@@ -6,7 +6,7 @@ import { getConsultants } from "@/lib/consultantService";
 import { useEffect, useState } from "react";
 import { countries } from "@/data/countries";
 import type { Consultant } from "@/types/consultant";
-import { supabase } from "@/lib/supabase";
+import { loadApprovedClaimedConsultantIds } from "@/lib/approvedConsultantClaimIds";
 
 const countryNames = countries.map((c) =>
   c.name.toLowerCase()
@@ -46,34 +46,11 @@ export default function ConsultantSearch({
   useEffect(() => {
     async function loadConsultants() {
       try {
-        const dbConsultants = await getConsultants();
-
-let approvedClaimedConsultantIds: string[] = [];
-
-try {
-  const { data: approvedClaims, error: claimsError } =
-    await supabase
-      .from("consultant_claims")
-      .select("consultant_id")
-      .eq("status", "approved");
-
-  if (claimsError) {
-    console.error(
-      "Load approved consultant claims error:",
-      claimsError
-    );
-  } else {
-    approvedClaimedConsultantIds =
-      (approvedClaims ?? []).map(
-        (claim) => claim.consultant_id
-      );
-  }
-} catch (error) {
-  console.error(
-    "Load approved consultant claims error:",
-    error
-  );
-}
+        const [dbConsultants, approvedClaimedConsultantIds] =
+          await Promise.all([
+            getConsultants(),
+            loadApprovedClaimedConsultantIds(),
+          ]);
 
 const formattedConsultants: Consultant[] =
           dbConsultants.map((c: any) => ({

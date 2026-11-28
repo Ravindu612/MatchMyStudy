@@ -185,297 +185,21 @@ if (!user) {
   return data;
 }
 
-export async function approveConsultantClaim(
-  claimId: string,
-  consultantId: string
-) {
-    // Get the claim first so we know who submitted it
-  const { data: existingClaim, error: getClaimError } =
-    await supabase
-      .from("consultant_claims")
-      .select("*")
-      .eq("id", claimId)
-      .single();
-
-  if (getClaimError) {
-    console.error(
-      "Get claim before approval error:",
-      getClaimError
-    );
-
-    throw getClaimError;
-  }
-
-  if (!existingClaim.claimant_id) {
-    throw new Error(
-      "This claim does not have a claimant ID."
-    );
-  }
-
-  const claimantId = existingClaim.claimant_id;
-
-  // Find the manual consultant
-  const manualConsultant = consultants.find(
-    (c) => c.id === consultantId
-  );
-
-  // ------------------------------------------------
-  // CASE 1: This is a manually created consultant
-  // ------------------------------------------------
-
-  if (manualConsultant) {
-    // Check whether this consultant already exists
-    // in Supabase using the slug.
-    const { data: existingConsultant, error: findError } =
-      await supabase
-        .from("consultants")
-        .select("id, slug")
-        .eq("slug", manualConsultant.slug)
-        .maybeSingle();
-
-    if (findError) {
-      console.error(
-        "Find existing consultant error:",
-        findError
-      );
-
-      throw findError;
-    }
-
-    let consultant;
-
-    // If it doesn't exist, create it
-    if (!existingConsultant) {
-      const { data: newConsultant, error: insertError } =
-        await supabase
-          .from("consultants")
-          .insert({
-            slug: manualConsultant.slug,
-            name: manualConsultant.name,
-
-            logo: manualConsultant.logo,
-            banner: manualConsultant.banner,
-
-            verified: manualConsultant.verified,
-
-            rating: manualConsultant.rating,
-            reviews: manualConsultant.reviews,
-
-            city: manualConsultant.city,
-            country: manualConsultant.country,
-
-            home_country:
-              manualConsultant.homeCountry,
-
-            destination_countries:
-              manualConsultant.destinationCountries,
-
-            services:
-              manualConsultant.services,
-
-            partner_universities:
-              manualConsultant.partnerUniversities,
-
-            phone: manualConsultant.phone,
-            email: manualConsultant.email,
-            website: manualConsultant.website,
-            address: manualConsultant.address,
-
-            contact_person:
-              manualConsultant.contactPerson,
-
-            maps: manualConsultant.maps,
-            facebook: manualConsultant.facebook,
-            instagram: manualConsultant.instagram,
-            linkedin: manualConsultant.linkedin,
-            youtube: manualConsultant.youtube,
-
-            established:
-              manualConsultant.established,
-
-            description:
-              manualConsultant.description,
-
-            gallery:
-              manualConsultant.gallery,
-
-            // Important
-claimed: true,
-
-// The consultant who successfully claimed
-// this manual profile is now the owner.
-owner_id: claimantId,
-
-// This profile was originally
-// manually created by MatchMyStudy
-created_by_consultant: false,
-
-// Keep Pro disabled until purchased
-is_pro: false,
-          })
-          .select()
-          .single();
-
-      if (insertError) {
-        console.error(
-          "Create consultant after claim approval error:",
-          insertError
-        );
-
-        throw insertError;
-      }
-
-      consultant = newConsultant;
-    } else {
-      // It already exists.
-      // Just mark it as claimed.
-     const { data: updatedConsultant, error: updateError } =
-  await supabase
-    .from("consultants")
-    .update({
-      claimed: true,
-      owner_id: claimantId,
-    })
-    .eq("id", existingConsultant.id)
-    .select()
-    .single();
-
-      if (updateError) {
-        console.error(
-          "Update claimed consultant error:",
-          updateError
-        );
-
-        throw updateError;
-      }
-
-      consultant = updatedConsultant;
-    }
-
-    // Finally mark the claim as approved
-    const { data: claim, error: claimError } =
-      await supabase
-        .from("consultant_claims")
-        .update({
-          status: "approved",
-        })
-        .eq("id", claimId)
-        .select()
-        .single();
-
-    if (claimError) {
-      console.error(
-        "Approve claim error:",
-        claimError
-      );
-
-      throw claimError;
-    }
-
-    return {
-      claim,
-      consultant,
-    };
-  }
-
-  // ------------------------------------------------
-  // CASE 2: Consultant already exists in Supabase
-  // ------------------------------------------------
-
-  const { data: consultant, error: consultantError } =
-  await supabase
-    .from("consultants")
-    .update({
-      claimed: true,
-      owner_id: claimantId,
-    })
-    .eq("id", consultantId)
-    .select()
-    .single();
-
-  if (consultantError) {
-    console.error(
-      "Update consultant claim error:",
-      consultantError
-    );
-
-    throw consultantError;
-  }
-
-  const { data: claim, error: claimError } =
-    await supabase
-      .from("consultant_claims")
-      .update({
-        status: "approved",
-      })
-      .eq("id", claimId)
-      .select()
-      .single();
-
-  if (claimError) {
-    console.error(
-      "Approve claim error:",
-      claimError
-    );
-
-    throw claimError;
-  }
-
-  return {
-    claim,
-    consultant,
-  };
-}
-
-export async function rejectConsultantClaim(
-  claimId: string
-) {
-  const { data, error } = await supabase
-    .from("consultant_claims")
-    .update({
-      status: "rejected",
-    })
-    .eq("id", claimId)
-    .select()
-    .single();
-
-  if (error) {
-    console.error(
-      "Reject claim error:",
-      error
-    );
-    throw error;
-  }
-
-  return data;
-}
-
-export async function getConsultantClaims() {
-  const { data, error } = await supabase
-    .from("consultant_claims")
-    .select("*")
-    .order("created_at", {
-      ascending: false,
-    });
-
-  if (error) {
-    console.error(
-      "Get consultant claims error:",
-      error
-    );
-    return [];
-  }
-
-  return data;
-}
-
 export async function getClaimForConsultant(
   consultantId: string
 ) {
+  // The signed-in person only. Row level security also hides other people's claims.
+  const user = await getCurrentUser();
+
+  if (!user) {
+    return null;
+  }
+
   const { data, error } = await supabase
     .from("consultant_claims")
     .select("*")
     .eq("consultant_id", consultantId)
+    .eq("claimant_id", user.id)
     .order("created_at", { ascending: false })
     .limit(1)
     .maybeSingle();
@@ -602,7 +326,8 @@ export function mapDbConsultant(dbConsultant: any): Consultant {
  * it has been claimed). Mirrors ConsultantProfileClient.
  */
 export async function getPublicConsultant(
-  slug: string
+  slug: string,
+  approvedClaimedConsultantIds: readonly string[]
 ): Promise<Consultant | null> {
   const dbConsultant = await getConsultantBySlug(slug);
 
@@ -616,12 +341,9 @@ export async function getPublicConsultant(
     return null;
   }
 
-  const { data: approvedClaim } = await supabase
-    .from("consultant_claims")
-    .select("id")
-    .eq("consultant_id", manualConsultant.id)
-    .eq("status", "approved")
-    .maybeSingle();
+  if (approvedClaimedConsultantIds.includes(manualConsultant.id)) {
+    return null;
+  }
 
-  return approvedClaim ? null : manualConsultant;
+  return manualConsultant;
 }

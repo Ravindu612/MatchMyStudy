@@ -26,6 +26,7 @@ import {
 } from "@/lib/consultantService";
 import { getCurrentUserProfile } from "@/lib/auth";
 import { supabase } from "@/lib/supabase";
+import { loadApprovedClaimedConsultantIds } from "@/lib/approvedConsultantClaimIds";
 
 type Props = {
   slug: string;
@@ -84,14 +85,10 @@ const [checkingPermissions, setCheckingPermissions] =
           );
 
         if (manualConsultant) {
-  const { data: approvedClaim } = await supabase
-    .from("consultant_claims")
-    .select("id")
-    .eq("consultant_id", manualConsultant.id)
-    .eq("status", "approved")
-    .maybeSingle();
+  const approvedClaimedConsultantIds =
+    await loadApprovedClaimedConsultantIds();
 
-  if (approvedClaim) {
+  if (approvedClaimedConsultantIds.includes(manualConsultant.id)) {
     setLoading(false);
     return;
   }

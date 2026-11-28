@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import ConsultantProfileClient from "@/components/consultant/ConsultantProfileClient";
 import { notFound } from "next/navigation";
 import { getPublicConsultant } from "@/lib/consultantService";
+import { listApprovedClaimedConsultantIds } from "@/lib/approvedConsultantClaims";
 import {
   DEFAULT_OPEN_GRAPH,
   DEFAULT_TWITTER,
@@ -20,7 +21,12 @@ export async function generateMetadata({
 }: Props): Promise<Metadata> {
   const { slug } = await params;
 
-  const consultant = await getPublicConsultant(slug);
+  const approvedClaimedConsultantIds =
+    await listApprovedClaimedConsultantIds();
+  const consultant = await getPublicConsultant(
+    slug,
+    approvedClaimedConsultantIds
+  );
 
   if (!consultant) {
     return {
@@ -156,7 +162,12 @@ export default async function ConsultantProfilePage({
 }: Props) {
   const { slug } = await params;
 
-  const consultant = await getPublicConsultant(slug);
+  const approvedClaimedConsultantIds =
+    await listApprovedClaimedConsultantIds();
+  const consultant = await getPublicConsultant(
+    slug,
+    approvedClaimedConsultantIds
+  );
 
   if (!consultant) {
     // Profiles the public can't see (e.g. unapproved, visible

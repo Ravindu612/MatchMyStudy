@@ -2,43 +2,102 @@
 
 import { useEffect, useState } from "react";
 import AdminNav from "@/components/admin/AdminNav";
-import {
-  getConsultantClaims,
-  approveConsultantClaim,
-  rejectConsultantClaim,
-} from "@/lib/consultantService";
+import { supabase } from "@/lib/supabase";
 
 type Claim = {
   id: string;
-  consultant_id: string;
-  consultant_name: string;
-  name: string;
-  email: string;
-  phone: string;
-  company_role: string;
-  message: string;
-  status: string;
+  consultant_id: string | null;
+  consultant_name: string | null;
+  name: string | null;
+  email: string | null;
+  phone: string | null;
+  company_role: string | null;
+  message: string | null;
+  status: string | null;
   created_at: string;
 };
+
+async function adminClaimRequest(path: string, body?: unknown) {
+  const {
+    data: { session },
+  } = await supabase.auth.getSession();
+
+  if (!session?.access_token) {
+    throw new Error("You must be logged in.");
+  }
+
+  const response = await fetch(path, {
+    method: body === undefined ? "GET" : "POST",
+    cache: "no-store",
+    headers: {
+      Authorization: `Bearer ${session.access_token}`,
+      ...(body === undefined
+        ? {}
+        : { "Content-Type": "application/json" }),
+    },
+    ...(body === undefined ? {} : { body: JSON.stringify(body) }),
+  });
+
+  const payload = (await response.json().catch(() => null)) as {
+    error?: string;
+    claims?: Claim[];
+  } | null;
+
+  if (!response.ok) {
+    throw new Error(payload?.error || "Could not complete that request.");
+  }
+
+  return payload;
+}
 
 export default function ClaimsPage() {
   const [claims, setClaims] = useState<Claim[]>([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
 
   async function loadClaims() {
-    const data = await getConsultantClaims();
-
-    setClaims(data);
+    const payload = await adminClaimRequest("/api/admin/consultant-claims");
+    setClaims(payload?.claims ?? []);
+    setError("");
     setLoading(false);
   }
 
   useEffect(() => {
-    loadClaims();
+    let cancelled = false;
+
+    async function start() {
+      try {
+        const payload = await adminClaimRequest("/api/admin/consultant-claims");
+
+        if (cancelled) {
+          return;
+        }
+
+        setClaims(payload?.claims ?? []);
+        setError("");
+        setLoading(false);
+      } catch (loadError) {
+        console.error(loadError);
+
+        if (!cancelled) {
+          setError(
+            loadError instanceof Error
+              ? loadError.message
+              : "Could not load claim requests."
+          );
+          setLoading(false);
+        }
+      }
+    }
+
+    void start();
+
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
-  async function handleApprove(
-    claim: Claim
-  ) {
+  async function handleApprove(claim: Claim) {
     const confirmed = window.confirm(
       `Approve the claim for ${claim.consultant_name}?`
     );
@@ -46,26 +105,26 @@ export default function ClaimsPage() {
     if (!confirmed) return;
 
     try {
-      await approveConsultantClaim(
-        claim.id,
-        claim.consultant_id
-      );
+      await adminClaimRequest("/api/admin/consultant-claims/approve", {
+        claimId: claim.id,
+        consultantId: claim.consultant_id,
+      });
 
       await loadClaims();
 
       alert("Claim approved successfully.");
-    } catch (error) {
-      console.error(error);
+    } catch (approveError) {
+      console.error(approveError);
 
       alert(
-        "Could not approve the claim."
+        approveError instanceof Error
+          ? approveError.message
+          : "Could not approve the claim."
       );
     }
   }
 
-  async function handleReject(
-    claim: Claim
-  ) {
+  async function handleReject(claim: Claim) {
     const confirmed = window.confirm(
       `Reject the claim for ${claim.consultant_name}?`
     );
@@ -73,18 +132,20 @@ export default function ClaimsPage() {
     if (!confirmed) return;
 
     try {
-      await rejectConsultantClaim(
-        claim.id
-      );
+      await adminClaimRequest("/api/admin/consultant-claims/reject", {
+        claimId: claim.id,
+      });
 
       await loadClaims();
 
       alert("Claim rejected.");
-    } catch (error) {
-      console.error(error);
+    } catch (rejectError) {
+      console.error(rejectError);
 
       alert(
-        "Could not reject the claim."
+        rejectError instanceof Error
+          ? rejectError.message
+          : "Could not reject the claim."
       );
     }
   }
@@ -115,9 +176,15 @@ export default function ClaimsPage() {
           to claim existing business profiles.
         </p>
 
+        {error && (
+          <p className="mt-6 rounded-2xl bg-red-50 px-4 py-3 text-red-700" role="alert">
+            {error}
+          </p>
+        )}
+
         <div className="mt-10 space-y-6">
 
-          {claims.length === 0 ? (
+          {!error && claims.length === 0 ? (
             <div className="rounded-2xl bg-white p-8 shadow">
               No claim requests yet.
             </div>

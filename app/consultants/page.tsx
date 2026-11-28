@@ -3,7 +3,7 @@ import ConsultantCTA from "@/components/ConsultantCTA";
 import { STATIC_META } from "@/lib/seo-meta";
 import { consultants } from "@/data/consultants";
 import { getConsultants, mapDbConsultant } from "@/lib/consultantService";
-import { supabase } from "@/lib/supabase";
+import { listApprovedClaimedConsultantIds } from "@/lib/approvedConsultantClaims";
 import type { Consultant } from "@/types/consultant";
 import JsonLd from "@/components/JsonLd";
 import { hubPageJsonLd } from "@/lib/hub-jsonld";
@@ -26,23 +26,12 @@ export const revalidate = 3600;
  */
 async function getListedConsultants(): Promise<Consultant[]> {
   try {
-    const dbConsultants = ((await getConsultants()) ?? []).map(
-      mapDbConsultant
-    );
-
-    let claimedIds = new Set<string>();
-    const { data: approvedClaims, error: claimsError } = await supabase
-      .from("consultant_claims")
-      .select("consultant_id")
-      .eq("status", "approved");
-
-    if (claimsError) {
-      console.error("Load approved consultant claims error:", claimsError);
-    } else {
-      claimedIds = new Set(
-        (approvedClaims ?? []).map((claim) => claim.consultant_id)
-      );
-    }
+    const [dbRows, approvedIds] = await Promise.all([
+      getConsultants(),
+      listApprovedClaimedConsultantIds(),
+    ]);
+    const dbConsultants = (dbRows ?? []).map(mapDbConsultant);
+    const claimedIds = new Set(approvedIds);
 
     const dbSlugs = new Set(dbConsultants.map((c) => c.slug));
     const local = consultants.filter(

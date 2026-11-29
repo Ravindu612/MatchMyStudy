@@ -1591,6 +1591,54 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
+    title: "Small Trips, Big Memories: Travelling on a Student Budget During Term Breaks",
+    slug: "term-break-travel",
+    description:
+      "A practical, friendly guide for international students who want to travel during term breaks without overspending: exploring close to campus, checking visa and residence permit rules before you leave, cheaper trains and buses, safe budget stays, eating well for less, setting a realistic budget, and protecting your studies and rest.",
+    category: "Budget Study Guide",
+    date: "2026-11-29",
+    readTime: "6 min read",
+    intro:
+      "Studying abroad puts you closer to places you may only have seen in photos. A neighbouring city, a mountain lake, a coastline two hours away by train. When the term break arrives, it is tempting to try to see everything at once, and just as tempting to stay in your room because travel feels too expensive or too complicated.\n\nThere is a happy middle. With a little planning, short and simple trips can fit a student budget and become some of your favourite memories of the whole degree. Here is how to travel during your breaks without stress, overspending or paperwork surprises.",
+    sections: [
+      {
+        heading: "Start with your own backyard",
+        text: "The cheapest trip is often the closest one. Before you look at flights, look at a map of the region around your university. Small towns, national parks, old harbours and hiking trails within a few hours of campus are often easy to reach and much quieter than famous tourist spots.\n\nLocal students are a great source of ideas. Ask classmates where they go for a weekend, or where their families take visitors. You will often hear about places that never appear in travel guides, and you will learn more about the country you actually live in.",
+      },
+      {
+        heading: "Check your documents before you book",
+        text: "This is the one step you should never skip. If you plan to leave the country you study in, even for a few days, check what your student visa or residence permit allows. Some permits make it easy to travel to neighbouring countries and return, while others have conditions, and the country you visit may have its own entry rules for your passport.\n\nRead the official government guidance for both your study country and your destination, and ask your university's international office if anything is unclear. Make sure your passport and permit will still be valid when you come back, and carry any documents you need to show at the border. It takes an hour of reading, and it can save you from a very stressful journey home.",
+      },
+      {
+        heading: "Travel slowly and travel light",
+        text: "Trains and long-distance buses are often cheaper than flying once you add airport transfers and baggage fees, and the journey becomes part of the trip. Many countries offer student or youth discounts, railcards or off-peak fares, so it is worth asking at the station or checking the operator's website with your student card ready.\n\nPacking light helps too. A single backpack means no checked luggage fees, no waiting at baggage belts and easier walking between the station and your bed for the night. Two or three outfits, layers for the weather and a small bag of essentials are usually enough for a few days.",
+      },
+      {
+        heading: "Sleep cheaply, safely and well",
+        text: "Hostels, student-friendly guesthouses and shared rooms can keep costs low, and many have kitchens where you can cook simple meals. Read recent reviews carefully, especially comments about safety, cleanliness and location, and book through well-known platforms or the property's own website.\n\nIf you travel with friends, a shared apartment can work out cheaper per person than separate hostel beds. Wherever you stay, keep your passport and permit in a safe place, and send a friend or family member your plans and addresses.",
+      },
+      {
+        heading: "Eat like a local, not like a tourist",
+        text: "Food can quietly become the biggest cost of a trip. A good rule is one special meal, and everything else simple. Buy breakfast and picnic food from supermarkets or local markets, carry a refillable water bottle, and look for the places where students and workers eat at lunchtime rather than the restaurants on the main square.\n\nTrying local bakeries, street food and market stalls is often both cheaper and more memorable. Some of the best travel moments happen on a bench with bread, cheese and a view.",
+      },
+      {
+        heading: "Set a budget and a buffer",
+        text: "Before you go, decide what the whole trip may cost: travel, beds, food, entry tickets and a little for small surprises. Then add a buffer for things like a missed connection or an extra night. Paying for transport and accommodation in advance makes it easier to see what is left for daily spending.\n\nCheck how your bank card works abroad and whether it charges fees, and keep a second way to pay in a separate place. It is also worth checking whether your insurance covers you outside the country you study in, so you know what to do if you fall ill or lose something on the way.",
+      },
+      {
+        heading: "Protect your studies and your rest",
+        text: "Term breaks are not always holidays. You may have essays due, exams right after the break, or reading to catch up on. Plan your trip around those dates, not the other way round, and leave at least a day or two to rest before teaching starts again.\n\nIt is also completely fine to spend part of a break doing nothing much. A slow week of sleep, cooking and walks around your own city is still a good use of time off. The point of travelling during your studies is to enjoy the experience, not to collect as many places as possible.",
+      },
+    ],
+    coverImage: "/images/blog/term-break-travel.jpg",
+    coverImageAlt: "A red train crossing a stone viaduct through autumn forest in the Swiss mountains, seen from above",
+    unsplash: {
+      photographerName: "Willian Justen de Vasconcellos",
+      photographerUrl: "https://unsplash.com/@willianjusten",
+      photoUrl: "https://unsplash.com/photos/8DSudktoBMc",
+    },
+  },
+  {
     title: "Canada vs Australia for International Students",
     slug: "canada-vs-australia",
     description:

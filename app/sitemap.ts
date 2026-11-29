@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { supabase } from "@/lib/supabase";
+import { listApprovedClaimedConsultantIds } from "@/lib/approvedConsultantClaims";
 import { consultants } from "@/data/consultants";
 import { universities } from "@/data/universities";
 import { programs } from "@/data/programs";
@@ -250,37 +251,23 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   let approvedClaimedConsultantIds: string[] = [];
 
   try {
-    const { data: consultantsData, error: consultantsError } =
-      await supabase
+    const [consultantsResult, approvedIds] = await Promise.all([
+      supabase
         .from("consultants")
-        .select("id, slug, updated_at, created_at");
+        .select("id, slug, updated_at, created_at"),
+      listApprovedClaimedConsultantIds(),
+    ]);
 
-    if (consultantsError) {
+    if (consultantsResult.error) {
       console.error(
         "Sitemap consultant query error:",
-        consultantsError
+        consultantsResult.error
       );
     } else {
-      dbConsultants = consultantsData ?? [];
+      dbConsultants = consultantsResult.data ?? [];
     }
 
-    const { data: claimsData, error: claimsError } =
-      await supabase
-        .from("consultant_claims")
-        .select("consultant_id")
-        .eq("status", "approved");
-
-    if (claimsError) {
-      console.error(
-        "Sitemap consultant claims query error:",
-        claimsError
-      );
-    } else {
-      approvedClaimedConsultantIds =
-        (claimsData ?? []).map(
-          (claim) => claim.consultant_id
-        );
-    }
+    approvedClaimedConsultantIds = approvedIds;
   } catch (error) {
     console.error(
       "Sitemap consultant data error:",

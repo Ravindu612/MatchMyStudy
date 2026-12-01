@@ -1639,6 +1639,54 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
+    title: "Street Smart, Not Scared: Everyday Safety for International Students in a New City",
+    slug: "everyday-safety-abroad",
+    description:
+      "A calm, practical guide to staying safe in your first months abroad: learning your new neighbourhood, getting home at night, protecting your phone and documents, spotting common scams aimed at students, and knowing who to call if something goes wrong.",
+    category: "Student Life",
+    date: "2026-11-30",
+    readTime: "6 min read",
+    intro:
+      "A new city is exciting precisely because it is unfamiliar. The streets are different, the signs are in a new rhythm, and you do not yet know which corner shop stays open late or which shortcut is quiet after dark. Most international students have a safe, happy time abroad, and a big part of that comes from small habits rather than fear. You do not need to walk around expecting trouble. You just need to learn your new place the way locals already know it, and keep a few simple routines that look after you, your money and your documents.",
+    sections: [
+      {
+        heading: "Learn your neighbourhood in daylight",
+        text: "In your first week, take a slow walk around the area where you live, in daylight, without headphones. Find the nearest supermarket, pharmacy, bus or tram stop, and a café or shop that stays open into the evening. Notice which streets are busy and well lit, and which ones feel empty.\n\nThen walk your route to campus at least once before term starts. When you already know the way, you look and feel more confident, and you are much less likely to stop on a street corner staring at your phone. Ask older students or your residence staff which areas they like and whether there are any places they avoid at night. Local knowledge is usually more accurate than anything you read online before you arrived.",
+      },
+      {
+        heading: "Plan the trip home before you go out",
+        text: "Most worries about safety are really worries about getting home. Before an evening out, check how you will return: the last bus or train, a night service, a trusted taxi or ride app, or a friend who lives nearby. Save your home address in your phone and write it down somewhere too, in case your battery dies.\n\nWalk with friends when you can, and agree to message each other when everyone is home. Keep a small amount of charge in reserve by carrying a power bank or switching on low battery mode early. Many universities offer a night safety bus, a walk-home service or a campus security team that can accompany students late in the evening, so look these up during your first week and save the numbers before you ever need them.",
+      },
+      {
+        heading: "Keep your phone, cards and documents boring",
+        text: "The safest valuables are the ones nobody notices. On busy streets, public transport and in crowded places, keep your phone in a front pocket or a zipped bag rather than on a café table near the door. Carry one bank card for daily use and keep a backup card at home, so losing a wallet is an inconvenience rather than a crisis.\n\nYour passport is one of the most important things you own abroad. Unless you need it for a specific appointment, it is usually better kept somewhere secure at home, with a photocopy or a photo on your phone for reference. Make digital copies of your passport, visa or residence permit, admission letter and insurance documents, and store them in a secure cloud folder or email them to yourself. If anything goes missing, these copies make replacing it far easier.",
+      },
+      {
+        heading: "Know the scams that target students",
+        text: "International students are sometimes targeted by scams precisely because they are new and want to do everything correctly. A common pattern is a phone call, email or message claiming to be from immigration, the police, the tax office or your university, saying there is a problem with your visa or your fees and demanding urgent payment. Official bodies do not usually ask you to pay immediately by gift cards, cryptocurrency or a transfer to a personal account, and they do not threaten arrest over the phone.\n\nIf something feels urgent and frightening, slow down. Hang up, do not click the link, and contact the organisation yourself using the details on its official website. Your international student office is a good place to check whether a message is real.",
+      },
+      {
+        heading: "Trust your instincts and use your voice",
+        text: "If a situation, a person or a party starts to feel wrong, you are allowed to leave without explaining yourself. Step into a shop, a busy café or a well-lit station and give yourself a moment to think. Keep an eye on your drink, go out with people you trust, and look after your friends in the same way you would want them to look after you.",
+      },
+      {
+        heading: "Know who to call before you need them",
+        text: "In your first week, save a short list of contacts in your phone: the local emergency number, your university's security or emergency line, your residence office, a doctor or health service, and your country's embassy or consulate. Check the official websites for the right numbers rather than relying on memory or social media, as they differ from country to country.\n\nIf something does happen, such as a theft, an accident or a frightening experience, tell someone. Report crimes to the local police if you can, because you may need a report for insurance or replacement documents. Then contact your university's student support team, which can help with practical steps as well as how you feel afterwards.",
+      },
+      {
+        heading: "Confidence is the best habit",
+        text: "Safety abroad is not about staying in your room or seeing danger everywhere. It is about knowing your streets, planning your way home, keeping your important things quiet and backed up, and asking for help early. Build these habits in your first few weeks and they soon stop feeling like rules. They simply become the way you live in your new city, leaving you free to enjoy the late-night food, the new friends and the walks home under unfamiliar lights.",
+      },
+    ],
+    coverImage: "/images/blog/everyday-safety-abroad.jpg",
+    coverImageAlt: "People with umbrellas waiting at a pedestrian crossing on a rainy night beneath neon signs in Shinjuku, Tokyo",
+    unsplash: {
+      photographerName: "Jase Bloor",
+      photographerUrl: "https://unsplash.com/@jasebloor",
+      photoUrl: "https://unsplash.com/photos/sMP1im1Jbq4",
+    },
+  },
+  {
     title: "Canada vs Australia for International Students",
     slug: "canada-vs-australia",
     description:

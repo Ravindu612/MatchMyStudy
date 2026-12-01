@@ -1,13 +1,13 @@
 import Frame from "@/components/languageStudy/Frame";
+import StudyPhotoCard, {
+  languageStudyCardSizes,
+} from "@/components/languageStudy/StudyPhotoCard";
 import { skillCrumbs, skillIntro } from "@/lib/languageStudy/access";
+import { LANGUAGE_CARD_PHOTOS } from "@/lib/languageStudy/photos";
 import { LANGUAGE_CODES, type Skill } from "@/lib/languageStudy/types";
 import { LANGUAGE_NAMES, languagePath, parseSkill, skillPath } from "@/lib/languageStudy/paths";
 import { pageMeta } from "@/lib/seo-meta";
-import Link from "next/link";
 import { notFound } from "next/navigation";
-
-const linkClass =
-  "mt-4 inline-flex min-h-11 items-center font-semibold text-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700";
 
 export async function generateMetadata({
   params,
@@ -21,7 +21,7 @@ export async function generateMetadata({
     return {};
   }
 
-  const title = skill === "reading" ? "Practice Reading" : skill === "writing" ? "Practice Writing" : "Practice Listening";
+  const title = heading(skill);
 
   return pageMeta(
     skillPath(skill),
@@ -43,17 +43,25 @@ export default async function SkillPage({
   }
 
   return (
-    <Frame crumbs={skillCrumbs(skill)}>
-      <h1 className="text-4xl font-bold">{heading(skill)}</h1>
-      <p className="mt-4 leading-8 text-slate-700">{skillIntro(skill)}</p>
-      <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+    <Frame crumbs={skillCrumbs(skill)} width="wide">
+      <p className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-700">
+        Language Study
+      </p>
+      <h1 className="mt-2 text-4xl font-bold tracking-tight text-slate-900">{heading(skill)}</h1>
+      <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-700">{skillIntro(skill)}</p>
+      <h2 className="mt-10 text-2xl font-bold tracking-tight text-slate-900">Choose a language</h2>
+      <ul className="mt-6 grid gap-8 sm:grid-cols-2">
         {LANGUAGE_CODES.map((language) => (
-          <li key={language} className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h2 className="text-2xl font-bold">{LANGUAGE_NAMES[language]}</h2>
-            <p className="mt-2 text-slate-600">Start with the language, then choose a task.</p>
-            <Link href={languagePath(skill, language)} className={linkClass}>
-              Practice {LANGUAGE_NAMES[language]}
-            </Link>
+          <li key={language} className="flex h-full flex-col">
+            <StudyPhotoCard
+              href={languagePath(skill, language)}
+              title={LANGUAGE_NAMES[language]}
+              description={`Free tasks in ${LANGUAGE_NAMES[language]} open without an account. A signed-in result is saved to the account when the database is ready.`}
+              actionLabel={`Practice ${LANGUAGE_NAMES[language]}`}
+              photo={LANGUAGE_CARD_PHOTOS[language]}
+              sizes={languageStudyCardSizes}
+              headingLevel="h3"
+            />
           </li>
         ))}
       </ul>

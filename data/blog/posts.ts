@@ -1687,6 +1687,54 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
+    title: "Rest Is Part of the Plan: Sleep and Daily Rhythm in Your First Term Abroad",
+    slug: "sleep-and-rest-abroad",
+    description:
+      "A gentle, practical guide to sleeping well as a new international student: getting over jet lag, setting a rhythm that suits your timetable, handling noisy halls and late-night calls home, and knowing when tiredness is a sign to ask for support.",
+    category: "Student Life",
+    date: "2026-12-01",
+    readTime: "6 min read",
+    intro:
+      "When students plan a move abroad, they think about visas, flights, housing and money. Almost nobody plans for sleep. Yet in the first weeks it is often the thing that slips first: jet lag, a new bed, noisy corridors, late calls with family in another time zone, and a timetable that changes every day. Tired students find lectures harder to follow, feel homesick more sharply and get ill more easily. The good news is that sleep responds well to small, steady habits. You do not need a perfect routine. You need a rhythm that is kind to you and realistic for student life.",
+    sections: [
+      {
+        heading: "Land gently and reset your clock",
+        text: "If you crossed several time zones, expect a few rough nights. Your body clock adjusts gradually, and pushing against it too hard usually makes things worse.\n\nOn arrival, try to live on local time as soon as you can. Eat meals at local times, get outside into daylight during the morning, and if you must nap, keep it short and early in the afternoon. Avoid booking important appointments, like registration or a placement test, for your very first morning if you have a choice. Give yourself a soft landing of two or three days where the only goal is to eat, rest and find your way around.",
+      },
+      {
+        heading: "Choose an anchor time, not a perfect schedule",
+        text: "University timetables are uneven. One day starts at 8 a.m., the next at noon, and evenings fill up with events and group work. Trying to follow a strict bedtime every night can feel impossible.\n\nInstead, pick one anchor: a wake-up time you keep on most days, within an hour or so, even when your first class is later. A steady wake-up time does more to settle your sleep than an exact bedtime. On late-start days, use the quiet morning for reading, a walk or a proper breakfast instead of sleeping until lunch. Your body will start to feel sleepy at a more regular hour on its own.",
+      },
+      {
+        heading: "Make your room work for sleep",
+        text: "Student rooms are small and often do several jobs at once: bedroom, office, dining room and video-call studio. A few cheap changes can make a big difference.\n\nEarplugs and a simple eye mask are worth packing or buying in your first week, especially in shared halls or cities where summer nights stay light or winter streetlights shine through thin curtains. Keep your bed for sleeping and relaxing rather than studying, so your mind links it with rest. If your room gets cold, an extra blanket helps more than turning the heating up all night. And if noise from neighbours is a real problem, a friendly word or a message to your residence staff usually solves more than quiet resentment.",
+      },
+      {
+        heading: "Calls home without losing your nights",
+        text: "Time differences can quietly eat your sleep. The easiest moment for your family to call might be the middle of your night, and it is hard to say no to people you miss.\n\nAgree on a few regular call times that work for both sides, such as a weekend morning for you and an evening for them, or a short check-in before your lectures. Explain that you are trying to protect your sleep so you can do well in your studies. Most families understand quickly, and a planned call often feels warmer than a rushed one at 2 a.m. Voice notes and messages can fill the gaps in between.",
+      },
+      {
+        heading: "Screens, caffeine and the all-nighter myth",
+        text: "Scrolling in bed and late coffee are familiar habits for many students, and they do affect sleep. Try putting your phone across the room or switching it to night mode an hour before you want to sleep, and keep strong coffee or energy drinks to earlier in the day.\n\nAround deadlines, it is tempting to work through the night. In practice, an all-nighter usually produces tired, slower work and leaves you weaker for the next day. Starting assignments earlier, breaking them into small pieces and asking tutors questions in good time will protect both your grades and your sleep.",
+      },
+      {
+        heading: "When tiredness is telling you something",
+        text: "Some weeks will simply be tiring, and that is normal. But if you are struggling to sleep most nights for several weeks, feel exhausted no matter how long you rest, or notice that low mood, worry or loneliness are keeping you awake, please do not just push through.\n\nUniversities usually have a student wellbeing or counselling service, and local doctors can help with ongoing sleep problems too. Your international student office can point you to the right place if you are unsure where to start. Asking for help early is a sign of good judgment, not weakness.",
+      },
+      {
+        heading: "Rest is part of studying well",
+        text: "It can feel as though every hour abroad should be spent studying, exploring or meeting people. But rest is what makes all of that possible. A steady wake-up time, a calmer room, sensible call times and a little care with screens and caffeine will not make you a perfect sleeper overnight. They will give you more good days than bad ones, and that is what turns a hectic first term into a life you can actually enjoy.",
+      },
+    ],
+    coverImage: "/images/blog/sleep-and-rest-abroad.jpg",
+    coverImageAlt: "A woman sitting up in a bed with white sheets, pushing a sleep mask up from her eyes, in a bright attic bedroom with bookshelves",
+    unsplash: {
+      photographerName: "Toa Heftiba",
+      photographerUrl: "https://unsplash.com/@heftiba",
+      photoUrl: "https://unsplash.com/photos/A-pnaslNWk0",
+    },
+  },
+  {
     title: "Canada vs Australia for International Students",
     slug: "canada-vs-australia",
     description:

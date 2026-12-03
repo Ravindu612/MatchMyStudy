@@ -1735,6 +1735,54 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
+    title: "The Notebook Habit: Keeping a Journal Through Your Time Abroad",
+    slug: "journal-abroad",
+    description:
+      "A warm, practical guide to keeping a simple journal while you study abroad: why it helps with homesickness and stress, how to start without pressure, what to write on busy days, and how your notes become a record of how much you have grown.",
+    category: "Student Life",
+    date: "2026-12-03",
+    readTime: "6 min read",
+    intro:
+      "The first weeks abroad are full of small firsts. The first time you understood a joke in the local language. The first meal you cooked that actually tasted like home. The first evening you walked back to your room and it felt, for a moment, like yours.\n\nMost of these moments disappear surprisingly fast. New ones arrive every day and push the old ones out. A journal is a simple way to keep them, and it quietly does much more than that. It gives your thoughts somewhere to land, helps you notice patterns in your weeks, and leaves you with a record of a time in your life you will want to remember. You do not need to be a writer. You only need a notebook and a few minutes.",
+    sections: [
+      {
+        heading: "Why a journal helps more than you expect",
+        text: "Moving abroad means processing a lot at once: a new language, new rules, new people and a new version of yourself. When all of that stays in your head, it tends to swirl, especially late at night. Writing it down slows it to the speed of your pen, and things that felt huge often look more manageable on paper.\n\nA journal also shows you change you would otherwise miss. On a hard day it can feel as though nothing is getting easier. Then you read an entry from your second week, when buying a bus ticket felt like an exam, and realise how far you have come. That kind of evidence is hard to argue with.",
+      },
+      {
+        heading: "Start small enough that you will keep going",
+        text: "The most common reason journals end up empty is that people start too big. They promise themselves a full page every night, miss two days, and give up. Aim much lower. Three lines a day is plenty. So is one sentence on busy days.\n\nPick a moment that already exists in your routine, such as with your morning coffee, on the bus home or just before you turn off the light, and attach the habit to it. Choose a notebook you like holding, or a notes app if you always have your phone. The best format is simply the one you will actually open.",
+      },
+      {
+        heading: "What to write when you do not know what to write",
+        text: "A blank page can freeze anyone, so keep a few easy prompts in the back of your notebook. What surprised me today? What was one small win? What did I find difficult, and what might help tomorrow? What made me laugh? Who did I talk to?\n\nYou can also make lists instead of sentences: new words you learned, foods you tried, places you want to visit, questions to ask your tutor. Lists are quick, they are satisfying to look back on, and on tired evenings they feel much lighter than writing paragraphs.",
+      },
+      {
+        heading: "Let it hold the hard days too",
+        text: "A journal does not have to be cheerful. Some entries will be about missing home, a disappointing mark, a misunderstanding with a flatmate or simply feeling out of place. Writing honestly about those days is useful. It helps you name what you are feeling, and naming a feeling is often the first step towards dealing with it.\n\nTry to end even a difficult entry with one small next step, such as calling a friend, going for a walk or emailing a tutor. And if you notice that most of your entries over several weeks are heavy, treat that as a signal to talk to someone. Your university's student support or wellbeing team is there for exactly this, and reaching out is a sign of strength, not failure.",
+      },
+      {
+        heading: "Use it to practise the local language",
+        text: "If you are learning the language of your new country, your journal is a safe, private place to practise. Try writing one or two sentences a day in that language, even very simple ones. Nobody will mark them, and mistakes cost nothing.\n\nOver a term, you will be able to see your sentences get longer and more confident. You can also jot down phrases you hear in shops, on the radio or in class, then try using one in your own writing that evening. It turns everyday listening into gentle, steady practice.",
+      },
+      {
+        heading: "Add more than words",
+        text: "Journals abroad often become little scrapbooks, and that is part of the fun. Tape in a ticket from your first train journey, a receipt from a cafe you loved, a pressed leaf from a park walk or a note a classmate passed you. Sketch the view from your window, even badly. Small objects bring back memories in a way that photos on a phone sometimes do not.\n\nIf you prefer digital, a private folder with one photo and one line per day works in a similar way. The point is to keep the texture of ordinary days, not just the big trips.",
+      },
+      {
+        heading: "A record you will be glad to have",
+        text: "One day your time abroad will be something you look back on rather than something you are living. Your journal will remind you not only of what you did, but of who you were while you did it: nervous, curious, brave in small ways every day.\n\nIt can be practical later, too. When you write a CV, prepare for a job interview or apply for further study, you will have real examples of challenges you faced and how you handled them. But mostly, it is a gift to your future self. Start tonight, with three lines. That is enough.",
+      },
+    ],
+    coverImage: "/images/blog/journal-abroad.jpg",
+    coverImageAlt: "An open lined notebook with autumn leaves on its pages beside a lit candle, a mug of black coffee and a knitted cardigan on a wooden table",
+    unsplash: {
+      photographerName: "Kevin Wiegand",
+      photographerUrl: "https://unsplash.com/@kevinwiegand",
+      photoUrl: "https://unsplash.com/photos/PgfSWgL3wjI",
+    },
+  },
+  {
     title: "Canada vs Australia for International Students",
     slug: "canada-vs-australia",
     description:

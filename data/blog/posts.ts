@@ -73,6 +73,54 @@ export function formatBlogDate(date: string) {
 
 export const blogPosts: BlogPost[] = [
   {
+    title: "Two Good Paths: How to Choose Between University Offers Without Regret",
+    slug: "choosing-between-offers",
+    description:
+      "A calm, practical guide for students holding more than one university offer: comparing the real cost, the course itself, the place you would live and what comes after graduation, plus how to handle deadlines, deposits and the feeling of saying no.",
+    category: "Choosing a Program",
+    date: "2026-12-02",
+    readTime: "6 min read",
+    intro:
+      "Getting one offer feels like relief. Getting two or three can feel strangely heavy. Suddenly the question is no longer whether you can study abroad but where, and every option seems to carry a different version of your future.\n\nThere is rarely a perfect answer. Most of the time you are choosing between two good paths, each with its own trade-offs. This guide is about making that choice carefully and calmly, so that whichever door you walk through, you know why you chose it.",
+    sections: [
+      {
+        heading: "Start with the deadlines, not the dream",
+        text: "Before you compare anything else, write down every date attached to each offer: when you must accept or decline, when any deposit is due, when accommodation applications open, and when conditions such as final grades or language test results must be met. Some universities give you weeks to decide. Others want a reply much sooner.\n\nPut these dates in one calendar. Knowing exactly how much time you have takes a lot of pressure out of the decision, and it stops you from losing a good option simply because a deadline passed while you were still thinking. If you need more time, it is usually fine to email the admissions office politely and ask whether an extension is possible. The worst they can say is no.",
+      },
+      {
+        heading: "Compare the full cost, not just the tuition",
+        text: "Tuition is the number everyone notices first, but it is only part of the picture. For each offer, build a simple yearly budget: tuition, rent, food, transport, health insurance, visa costs, flights home, and course materials. Living costs in a capital city and a small university town can be very different, even inside the same country.\n\nThen subtract anything you have actually been offered in writing, such as a scholarship, a fee waiver or a guaranteed room. Be careful with money you are only hoping for. A scholarship you might win next year is not the same as one already in your offer letter. Use the official university and government websites for every figure, and note the date you checked, because fees and living cost guidance change from year to year.",
+      },
+      {
+        heading: "Look closely at what you would actually study",
+        text: "Two programs with almost the same name can feel completely different once you are inside them. Open the module or course list for each one and read it slowly. Which subjects are compulsory, and which can you choose? Is there a placement, a project, a thesis or a year abroad? How are students assessed: mostly exams, mostly coursework, or a mix?\n\nAsk yourself a simple question: in which program would you be more excited to open the timetable on a Monday morning? Rankings and reputation matter, but you will spend years living with the content. A course that genuinely interests you is often the one you will do best in.",
+      },
+      {
+        heading: "Picture the life around the classroom",
+        text: "You are not only choosing a university. You are choosing a city, a climate, a pace of life and a place to call home for several years. Look at photos and maps, read student union pages, and watch videos made by current students rather than only official marketing.\n\nThink about the things that shape ordinary days. How far would you live from campus? Is there a community from your home country, and do you want one nearby or would you rather mix more widely? How long and how expensive is the journey home? If you can, ask the university to connect you with a current international student. A short honest conversation can tell you more than a glossy brochure.",
+      },
+      {
+        heading: "Think about what comes after graduation",
+        text: "Your degree is a beginning, not an end. For each option, find out what support the careers service offers international students, whether the program has links with employers, and what recent graduates have gone on to do. Many universities publish graduate outcome information on their websites.\n\nIf staying and working after your studies matters to you, read the official government immigration pages for each country, since post-study work rules differ widely and can change. Do not rely on social media posts or old forum threads for this. If your plan is to return home, think about how each degree and university will be recognised by employers there.",
+      },
+      {
+        heading: "Make a simple decision table",
+        text: "When everything feels tangled, put it on paper. Draw a table with your offers across the top and the things that matter to you down the side: cost, course content, location, career prospects, support services and your gut feeling. Give each a score, and give extra weight to the two or three things you care about most.\n\nThe table will not make the decision for you, but it often shows you something you already know. If one option keeps winning on the things you weighted highest, that is worth listening to. If the scores are almost equal, take that as reassurance: you are choosing between two good futures, and either can work.",
+      },
+      {
+        heading: "Accept one, decline the others kindly",
+        text: "Once you have decided, accept your chosen offer through the official route the university describes, keep copies of every confirmation, and pay any deposit only through official payment channels. Then decline the other offers properly rather than simply ignoring them. A short, polite message frees your place for another student and leaves a good impression if you ever apply there again.\n\nIt is normal to feel a small pang of loss for the path you did not take. That does not mean you chose wrong. It simply means both options mattered. Now turn your attention to the one you chose, and start getting ready for it.",
+      },
+    ],
+    coverImage: "/images/blog/choosing-between-offers.jpg",
+    coverImageAlt: "A woodland path in Bagley Wood near Oxford with soft sunlight shining through the trees",
+    unsplash: {
+      photographerName: "James Wainscoat",
+      photographerUrl: "https://unsplash.com/@tumbao1949",
+      photoUrl: "https://unsplash.com/photos/B39sytfI0-4",
+    },
+  },
+  {
     title: "Before You Pay a Deposit: How to Find Student Housing Abroad Safely",
     slug: "before-you-pay-a-deposit",
     description: "A calm guide to finding a room abroad from far away: where to look first, the warning signs of a rental scam, what to check in a contract, and when it is safe to send money.",

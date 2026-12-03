@@ -440,7 +440,7 @@ export const universityUpdatedAt: Record<string, string> = {
   "university-of-alberta": "2026-10-04",
   "university-of-algarve": "2026-07-08",
   "university-of-alicante": "2026-07-08",
-  "university-of-amsterdam": "2026-07-08",
+  "university-of-amsterdam": "2026-12-03",
   "university-of-antwerp": "2026-07-08",
   "university-of-auckland": "2026-11-26",
   "university-of-aveiro": "2026-07-08",

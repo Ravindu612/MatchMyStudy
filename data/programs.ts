@@ -42,6 +42,7 @@ import { macquarieUniversityPrograms } from "./programs/australia/macquarieUnive
 import { deakinUniversityPrograms } from "./programs/australia/deakinUniversityPrograms";
 import { universityOfWesternAustraliaPrograms } from "./programs/australia/universityOfWesternAustraliaPrograms";
 import { universityOfOtagoPrograms } from "./programs/newZealand/universityOfOtagoPrograms";
+import { universityOfAmsterdamPrograms } from "./programs/netherlands/universityOfAmsterdamPrograms";
 import { newYorkUniversityPrograms } from "./programs/unitedStates/newYorkUniversityPrograms";
 import { northeasternUniversityPrograms } from "./programs/unitedStates/northeasternUniversityPrograms";
 import { columbiaUniversityPrograms } from "./programs/unitedStates/columbiaUniversityPrograms";
@@ -188,6 +189,7 @@ export const programs: Program[] = [
   ...deakinUniversityPrograms,
   ...universityOfWesternAustraliaPrograms,
   ...universityOfOtagoPrograms,
+  ...universityOfAmsterdamPrograms,
   ...newYorkUniversityPrograms,
   ...northeasternUniversityPrograms,
   ...columbiaUniversityPrograms,

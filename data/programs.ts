@@ -104,6 +104,7 @@ import { masseyUniversityPrograms } from "./programs/newZealand/masseyUniversity
 import { universityOfWaikatoPrograms } from "./programs/newZealand/universityOfWaikatoPrograms";
 import { lincolnUniversityPrograms } from "./programs/newZealand/lincolnUniversityPrograms";
 import { delftUniversityOfTechnologyPrograms } from "./programs/netherlands/delftUniversityOfTechnologyPrograms";
+import { erasmusUniversityRotterdamPrograms } from "./programs/netherlands/erasmusUniversityRotterdamPrograms";
 export type ProgramLevel =
   | "Bachelor"
   | "Master"
@@ -251,6 +252,7 @@ export const programs: Program[] = [
   ...universityOfWaikatoPrograms,
   ...lincolnUniversityPrograms,
   ...delftUniversityOfTechnologyPrograms,
+  ...erasmusUniversityRotterdamPrograms,
   {
     name: "Bachelor's Programme in Science and Technology",
     slug: "bachelor-science-technology-aalto-university",

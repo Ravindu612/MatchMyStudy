@@ -110,7 +110,7 @@ export const universityUpdatedAt: Record<string, string> = {
   "emlyon-business-school": "2026-07-08",
   "eotvos-lorand-university": "2026-07-08",
   "epfl": "2026-07-08",
-  "erasmus-university-rotterdam": "2026-07-08",
+  "erasmus-university-rotterdam": "2026-12-05",
   "erciyes-university": "2026-07-08",
   "eskisehir-technical-university": "2026-07-08",
   "eszterhazy-karoly-catholic-university": "2026-07-08",

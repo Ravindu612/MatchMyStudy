@@ -1831,6 +1831,54 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
+    title: "Find Your Corner: Libraries, Study Spaces and a Routine That Works Abroad",
+    slug: "study-spaces-abroad",
+    description:
+      "A friendly guide to finding places to focus when you study abroad: how university libraries really work, quiet zones and unwritten rules, building a small map of study spots, making your room work and studying alongside friends.",
+    category: "Student Life",
+    date: "2026-12-04",
+    readTime: "6 min read",
+    intro:
+      "In your first week abroad, someone will probably say, \"See you at the library.\" It sounds simple, but for many international students the library is one of the most unfamiliar places on campus. It may be split into silent and noisy floors, full of rooms you can book and machines you are not sure you may use.\n\nFinding a place where you can actually focus is one of the quiet foundations of a good term. Your room might be small, your flat might be loud, and your timetable might leave long gaps between classes. This guide is about finding your spots, learning how the library really works, and building a study routine that fits the life you are living now.",
+    sections: [
+      {
+        heading: "Why where you study matters more than you think",
+        text: "At home, you may have had one place where studying simply happened: a desk in your bedroom, a corner of the kitchen table, a school library you knew by heart. Abroad, that place does not exist yet. Without it, studying drifts into bed or onto the sofa, and a two-hour task takes all day.\n\nOur brains link places with habits. When you sit in the same spot to work, your mind starts to settle into focus faster. When you study where you also sleep, scroll and call home, the lines blur. You do not need a perfect setup. You need a few places that mean \"this is where I work\", so you can switch on, and later switch off.",
+      },
+      {
+        heading: "Take the library tour, even if it feels basic",
+        text: "Most universities run library tours or short introductions in the first weeks of term. Go, even if it sounds dull. In half an hour you will learn things that can take a whole semester to discover alone: how to find books on the shelves, where the printers are, how to borrow and renew, and which floors are meant for quiet work.\n\nAsk about the library website as well. Many libraries give you access to online journals, e-books and databases that you would never find with a normal search engine. Learning how to use them early makes your first essay much less stressful. And if something confuses you later, ask a librarian. It is their job, and most of them enjoy it.",
+      },
+      {
+        heading: "Learn the zones and the unwritten rules",
+        text: "Libraries abroad are often divided into zones. Silent areas mean no talking at all, sometimes not even whispering. Quiet areas allow a soft word now and then. Group areas are for discussion, and bookable rooms are for projects or practice presentations. Signs usually explain this, but the unwritten rules matter too.\n\nWatch what other students do. In some places, leaving your bag on a chair to save it for hours is frowned upon. Food may be banned on some floors and fine on others. Phone calls usually happen in stairwells or outside. If you are unsure, it is completely fine to ask the person next to you or a staff member.",
+      },
+      {
+        heading: "Build a small map of study spots",
+        text: "The library is not the only option, and it can get very full near deadlines. Over your first month, try to collect three or four places you can rely on. Look for quiet corners in department buildings, empty seminar rooms between classes, student union lounges, a public city library or a calm cafe that does not mind you staying with one cup.\n\nEach spot can have its own role. Perhaps one silent floor is for deep reading, a busier cafe is for answering emails and a group room is for project meetings. Having choices means one crowded room does not wreck your plans.",
+      },
+      {
+        heading: "Make your room work too",
+        text: "There will be evenings when going out is not realistic, especially in winter. A few small changes can turn even a tiny room into a better place to study. Keep one surface, even half a desk, just for work. Find a light that is bright enough. A cheap pair of earplugs or headphones can help if your flat is lively.\n\nIt also helps to have a small start and stop ritual: clear the desk, put your phone in a drawer, write down the one task you are working on. When you finish, close the laptop and tidy up, so your brain knows the working day is over.",
+      },
+      {
+        heading: "Studying alone, together",
+        text: "Studying is often lonely, especially in your first term. One gentle fix is to study alongside other people, even if you are working on different things. Ask a classmate or flatmate to meet you at the library at a set time. You each work quietly, then take a coffee break together.\n\nThese sessions keep you accountable, and they are also a low-pressure way to build friendships. Some libraries and student unions also run study sessions or writing groups, especially around exam time. If you see one advertised, give it a try.",
+      },
+      {
+        heading: "Your place to think",
+        text: "It may take a few weeks, but at some point you will walk into a particular room, sit at a particular desk and feel your shoulders drop a little. That is the moment a strange building becomes your place to think. It is one more small sign that you are not just visiting anymore. You belong there.",
+      },
+    ],
+    coverImage: "/images/blog/study-spaces-abroad.jpg",
+    coverImageAlt: "A long aisle between tall white library shelves packed with colourful books, with a student in a purple T-shirt walking away at the far end",
+    unsplash: {
+      photographerName: "Matt Benson",
+      photographerUrl: "https://unsplash.com/@mattgyver",
+      photoUrl: "https://unsplash.com/photos/cU-FwJXrEFg",
+    },
+  },
+  {
     title: "Canada vs Australia for International Students",
     slug: "canada-vs-australia",
     description:

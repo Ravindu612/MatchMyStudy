@@ -615,7 +615,7 @@ export const universityUpdatedAt: Record<string, string> = {
   "university-of-zaragoza": "2026-07-08",
   "university-of-zurich": "2026-07-08",
   "uppsala-university": "2026-07-08",
-  "utrecht-university": "2026-07-08",
+  "utrecht-university": "2026-12-04",
   "vaasa-university-of-applied-sciences": "2026-07-08",
   "vellore-institute-of-technology": "2026-07-08",
   "victor-babes-university-of-medicine-and-pharmacy-timisoara": "2026-07-08",

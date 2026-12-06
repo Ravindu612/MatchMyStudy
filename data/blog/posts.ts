@@ -1879,6 +1879,54 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
+    title: "A Few Hours a Week: Volunteering While You Study Abroad",
+    slug: "volunteering-abroad",
+    description:
+      "A warm, practical guide to volunteering as an international student: why it helps you settle in, where to find opportunities, checking your visa conditions first, choosing a role that fits and keeping it in balance with your studies.",
+    category: "Student Life",
+    date: "2026-12-05",
+    readTime: "6 min read",
+    intro:
+      "Somewhere in your new city this weekend, a group of people will meet to sort food donations, plant trees along a river, read with children at a library or help run a community event. Most of them will not be paid. Many of them will be students. And a surprising number will be internationals who wanted to feel part of the place, not just a visitor passing through.\n\nVolunteering is one of the quieter ways to settle into life abroad. It gives you a reason to leave campus, meet people of every age and practise the local language in real situations. This guide looks at why it is worth a few hours of your week, where to find good opportunities, what to check before you sign up and how to keep it from crowding out your studies.",
+    sections: [
+      {
+        heading: "Why give your time when time is short",
+        text: "International students are busy. There are lectures, readings, a new city to figure out and maybe a part-time job. Adding unpaid work can sound like the last thing you need. But volunteering often gives back more than it takes.\n\nIt breaks the campus bubble. Many students spend a whole year meeting only other students, often from their own course or country. A volunteer shift puts you next to retirees, parents, local teenagers and people who have lived in the city for decades. You also get something that is hard to find in your first months: the feeling of being useful. When everything is unfamiliar and you are constantly the one asking for help, it is good for your confidence to be the one helping.",
+      },
+      {
+        heading: "Where to find opportunities",
+        text: "Start with your university. Many student unions and careers services run volunteering programmes, keep lists of local charities that welcome students, or organise one-off days such as campus clean-ups and charity drives.\n\nBeyond campus, look at your city's volunteer centre or council website if it has one, public libraries, food banks, animal shelters, community gardens, museums and local festivals. Smaller groups often advertise on noticeboards in cafes, libraries and community centres. If a place you already visit feels welcoming, simply ask whether they ever need help.",
+      },
+      {
+        heading: "Check the rules before you sign up",
+        text: "This part is not exciting, but it matters. In some countries, student visa or residence conditions draw a line between genuine volunteering and unpaid work, and certain roles may count towards any limits on working hours. The rules differ from place to place and can change, so do not rely on what a friend in another country was told.\n\nBefore you commit to a regular role, read the official guidance for your visa and, if anything is unclear, ask your university's international student advice team. A good rule of thumb is to be cautious about any role that looks like a normal job without pay, or where you receive anything more than reasonable expenses. Some roles, especially those with children or vulnerable adults, may also need a background check, which can take a few weeks to arrange.",
+      },
+      {
+        heading: "Choose something that fits you",
+        text: "The best volunteer role is one you will keep showing up for. Think about what you enjoy and what you want to practise. If you want to improve the local language, choose something with plenty of conversation, such as serving at a community cafe or helping at events. If speaking still feels tiring, start with practical tasks like sorting donations, gardening or setting up rooms, where you can listen more and talk a little.\n\nYou can also connect volunteering to your studies. Engineering and design students might help at repair cafes, education students at homework clubs, health students at community wellbeing events, and business students with small charities that need help with social media or spreadsheets.",
+      },
+      {
+        heading: "Start small and protect your study time",
+        text: "It is easy to get excited and say yes to everything. Try a single event or a short trial shift first.\n\nIf you do take on a regular role, be honest about your timetable from the start. Most organisations are used to students and understand exam periods and trips home, as long as you tell them early. A couple of hours a week is plenty. Put your shifts in your calendar like a class, and if your coursework starts to slip, scale back rather than quietly disappearing.",
+      },
+      {
+        heading: "What you take with you",
+        text: "Volunteering gives you stories. In interviews, people often ask about a time you worked in a team, handled something unexpected or communicated across a language barrier. A Saturday shift at a busy food bank answers all three. Keep a short note of what you did, any training you completed and who coordinated your work. A coordinator who has watched you show up reliably for months can sometimes act as a local reference, which is valuable when you have little work history in a new country.",
+      },
+      {
+        heading: "A small piece of the city that is yours",
+        text: "After a few weeks, something shifts. The person at the next table remembers your name. You learn where the spare boxes live and which regular always arrives early with biscuits. The city stops being a backdrop to your studies and becomes a place where you belong to something. Some of the best lessons abroad happen on a Saturday morning, sorting tins with people you would never have met otherwise.",
+      },
+    ],
+    coverImage: "/images/blog/volunteering-abroad.jpg",
+    coverImageAlt: "Volunteers in gloves working along a long table of donated food, passing tins of soup and sorting bananas, cans and packets into bags",
+    unsplash: {
+      photographerName: "Joel Muniz",
+      photographerUrl: "https://unsplash.com/@jmuniz",
+      photoUrl: "https://unsplash.com/photos/3k3l2brxmwQ",
+    },
+  },
+  {
     title: "Canada vs Australia for International Students",
     slug: "canada-vs-australia",
     description:

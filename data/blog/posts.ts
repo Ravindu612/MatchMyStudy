@@ -1927,6 +1927,54 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
+    title: "Find Your Pace: Staying Active and Finding Your Sport in Your First Year Abroad",
+    slug: "staying-active-abroad",
+    description:
+      "A warm, practical guide to staying active as an international student: why movement helps you settle in, using your new city as a free gym, trying university clubs and sports, keeping a routine through busy weeks and starting gently without pressure.",
+    category: "Student Life",
+    date: "2026-12-06",
+    readTime: "6 min read",
+    intro:
+      "At home, you probably never had to think about moving your body. You walked to the shop, played with cousins on weekends, or kicked a ball with the same friends you had known for years. Then you move abroad, and suddenly your days are lectures, a desk, a laptop and a bed. By week five, a lot of students notice they have barely broken a sweat since arriving.\n\nStaying active abroad is not about becoming an athlete or chasing a perfect body. It is about feeling steadier, sleeping better, clearing your head and, quite often, finding your people. This guide looks at simple ways to keep moving in a new country, from free walks to university clubs, and how to make it stick when your timetable gets busy.",
+    sections: [
+      {
+        heading: "Why movement helps more than you expect",
+        text: "Moving abroad asks a lot of your mind. Everything is new, from the accent at the bakery to the way assignments are marked. Physical activity gives your brain a break from all that processing. A walk, a swim or a game often leaves you calmer and better able to focus afterwards.\n\nIt also gives your week a shape. When the first excitement fades and the days start to blur, a regular Tuesday run or Thursday training session becomes a small anchor. Something you look forward to, that belongs to you, in a place that still feels unfamiliar.",
+      },
+      {
+        heading: "Your new city is a free gym",
+        text: "Before you sign up for anything, look around. Most cities have parks, riversides, waterfront paths, hills and quiet residential streets that are perfect for walking or running. Exploring on foot is one of the nicest ways to get to know where you live. Pick a different direction each weekend and you will soon know the neighbourhoods and the best shortcuts.\n\nIf you have a bike or can rent one, cycling to campus turns your commute into exercise. Public outdoor fitness areas, free community runs in some cities and simple bodyweight workouts in your room all cost nothing. Start with what is already on your doorstep.",
+      },
+      {
+        heading: "Try the university clubs, even the strange ones",
+        text: "Universities in many countries have a sports centre, a list of student sports clubs, or both. Some clubs are competitive, but many have beginner groups or social sessions where nobody cares if you have never held a racket before. Look out for taster sessions and club fairs early in the term, when everyone is new and trying things.\n\nThis is a good moment to be curious. You might find a sport that is common in your new country but rare at home, such as rowing, ultimate frisbee, ice skating or a local team game you have only seen on television. Before joining, check the official sports pages for membership costs, what equipment you need and whether you need any insurance.",
+      },
+      {
+        heading: "Sport is a shortcut to friendship",
+        text: "Making friends abroad can feel slow when every conversation needs effort. Sport takes some of the pressure off. You are not sitting across a table trying to think of something to say. You are passing a ball, waiting for your turn on the climbing wall or laughing because everyone fell over at the same time.\n\nClubs often have social life built in, from meals after training to weekend trips. You see the same faces every week, which is exactly how friendships grow. And many clubs mix local and international students, so it can be a relaxed way to practise the language too.",
+      },
+      {
+        heading: "Keep it going when the weeks get busy",
+        text: "The hardest part is not starting. It is continuing when deadlines arrive, the weather turns or a cold knocks you out for a week. A few small habits help. Put your activity in your calendar like a class. Agree to go with a friend or flatmate, so you are less likely to skip. And keep a short backup option, such as a brisk walk or a quick workout in your room, for days when the full session is not possible. During exams, even a short walk around the block can clear your head.",
+      },
+      {
+        heading: "Start gently and listen to your body",
+        text: "If you have not been active for a while, build up slowly. Your body is already adjusting to a new climate, new food and possibly a new sleep pattern. It is fine to begin with walks and short sessions and add more as you feel ready. If you have a health condition or an old injury, it is worth speaking to a doctor before you take up something demanding, and to let your coach or instructor know.\n\nAnd remember that being active is not a test. Some weeks you will do a lot, some weeks very little. What matters is coming back to it.",
+      },
+      {
+        heading: "A city you know by heart",
+        text: "By the end of your first year, you may know your new city in a way few visitors do. Not just the famous sights, but the riverside path where you ran on cold mornings and the sports hall where you learned a new game. Movement has a way of turning a place into somewhere you belong. Lace up, step outside and see where it takes you.",
+      },
+    ],
+    coverImage: "/images/blog/staying-active-abroad.jpg",
+    coverImageAlt: "People jogging and walking across a sunny pedestrian bridge lined with trees and old street lamps, with a city skyline of tall buildings ahead",
+    unsplash: {
+      photographerName: "Eastman Childs",
+      photographerUrl: "https://unsplash.com/@eternalseconds",
+      photoUrl: "https://unsplash.com/photos/ycazg-6lTS0",
+    },
+  },
+  {
     title: "Canada vs Australia for International Students",
     slug: "canada-vs-australia",
     description:

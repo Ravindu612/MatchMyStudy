@@ -226,7 +226,7 @@ export const universityUpdatedAt: Record<string, string> = {
   "lab-university-of-applied-sciences": "2026-07-08",
   "lancaster-university": "2026-07-08",
   "laurea-university-of-applied-sciences": "2026-07-08",
-  "leiden-university": "2026-07-08",
+  "leiden-university": "2026-12-06",
   "lincoln-university-new-zealand": "2026-12-01",
   "lingnan-university": "2026-07-08",
   "linkoping-university": "2026-07-08",

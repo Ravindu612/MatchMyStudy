@@ -43,7 +43,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4.5 years",
     language: "English",
     tuitionNote:
-      "Master of Management portion (2026/27 Academic Calendar): CAD 60,937.66 in total for international students and CAD 34,011.98 for Canadian students, paid in instalments during the bachelor's years and the six-month MM. This is charged on top of the normal tuition for your bachelor's program (for example, 2026/27 first-year international tuition is CAD 53,082.00 for a BSc or CAD 51,530.40 for a BA). UBC Sauder lists CAD 63,376 (international) and CAD 34,693 (Canadian) for its next intake. Tuition only; student fees, health insurance and housing are extra.",
+      "Master of Management portion (2026/27 Academic Calendar): CAD 60,937.66 in total for international students and CAD 34,011.98 for Canadian students, paid in instalments during the bachelor's years and the six-month MM. This is charged on top of the normal tuition for your bachelor's program (for example, 2027/28 first-year international tuition is CAD 55,205.10 for a BSc or CAD 53,591.40 for a BA). UBC Sauder lists CAD 63,376 (international) and CAD 34,693 (Canadian) for its next intake. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Bachelor + Master of Management (B+MM) dual degree lets UBC Vancouver students earn a bachelor's degree in an eligible non-business program and a Master of Management from UBC Sauder in about four and a half years. Students take business modules during each year of their undergraduate degree, then study full-time for six months in the Master of Management (accounting, finance, marketing, strategy) starting in the summer after graduation. You apply to UBC for an eligible bachelor's program and send a separate supplemental application to UBC Sauder, either when applying for first year or later for entry in second or third year.",
     officialProgramUrl:
@@ -71,7 +71,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Forestry - Natural Resources rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Forestry - Natural Resources rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Bioeconomy Sciences and Technology (BEST) at UBC Vancouver is a four-year major in the Bachelor of Science in Natural Resources from the Faculty of Forestry and Environmental Stewardship, described by UBC as Canada's first comprehensive program focused on the bioeconomy. It builds a foundation in science and technology for designing renewable materials, energy and sustainable land-use strategies, alongside statistics, project management, communication and public participation, with an optional Minor in Commerce and a five-year co-op option. Students are admitted directly into the BSc in Natural Resources and declare the major at the end of first year.",
     officialProgramUrl:
@@ -99,7 +99,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,678.30 per year for international students (Sauder rate, CAD 2,222.61 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits; CAD 9,188.40 in years 2 to 4). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 69,345.30 per year for international students (Sauder rate, CAD 2,311.51 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits; CAD 9,372.00 in years 2 to 4). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Business and Computer Science (BUCS) at UBC Vancouver is a four-year Bachelor of Commerce combined major, run jointly by the UBC Sauder School of Business and the Department of Computer Science, in which students take core commerce and computer science courses in every year. It is designed for graduates who want to apply IT solutions in business, lead technology projects or move into management roles in tech companies, and co-op is available. Students are first admitted to the Bachelor of Commerce and then apply for BUCS through a competitive application each May to June, which newly admitted students can complete before first year.",
     officialProgramUrl:
@@ -128,7 +128,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 56,620.80 per year for international students (Land and Food Systems rate, CAD 1,769.40 per credit x 32 credits) and CAD 6,614.08 for Canadian students (CAD 206.69 per credit x 32 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 58,885.44 per year for international students (Land and Food Systems rate, CAD 1,840.17 per credit x 32 credits) and CAD 6,746.24 for Canadian students (CAD 210.82 per credit x 32 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Business and Markets at UBC Vancouver is a four-year Bachelor of Science in Food and Resource Economics from the Faculty of Land and Food Systems that uses applied economics and data analysis to study how markets, business practices and international trade affect food supply, food security and the environment. Upper-year courses come from the Food and Resource Economics group, the Vancouver School of Economics and UBC Sauder, restricted electives can include Sauder courses in marketing, finance and accounting, and co-op is available. Students are admitted directly into the BSc in Food and Resource Economics from secondary school; the first two years are shared with the Data Analytics major, and the Business and Markets courses follow in years three and four.",
     officialProgramUrl:
@@ -156,7 +156,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition for international students: CAD 53,082.00 per year on the BSc route (Science rate, CAD 1,769.40 per credit x 30 credits) or CAD 51,530.40 on the BA route (Arts rate, CAD 1,717.68 per credit x 30 credits). Canadian students pay CAD 6,200.70 on either route (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition for international students: CAD 55,205.10 per year on the BSc route (Science rate, CAD 1,840.17 per credit x 30 credits) or CAD 53,591.40 on the BA route (Arts rate, CAD 1,786.38 per credit x 30 credits). Canadian students pay CAD 6,324.60 on either route (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "UBC Vancouver's combined majors in Statistics pair statistical training with a second subject, so students build statistical reasoning, computing and mathematics alongside another discipline. Options include the BSc Combined Majors in Statistics and Economics and in Computer Science and Statistics, the BA Combined Major in Economics and Statistics, and combined honours with Mathematics or Computer Science, with co-op available. None of these is direct entry: BSc students are admitted to the Faculty of Science and apply for the combined major after first year (the Statistics and Economics option also goes through the Economics admission process), while BA students are admitted to Arts and apply to the Vancouver School of Economics.",
     officialProgramUrl:
@@ -201,7 +201,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,678.30 per year for international students (Sauder rate, CAD 2,222.61 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits; CAD 9,188.40 in years 2 to 4). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 69,345.30 per year for international students (Sauder rate, CAD 2,311.51 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits; CAD 9,372.00 in years 2 to 4). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Bachelor of Commerce at the UBC Sauder School of Business is a four-year business degree that starts with core business, management and leadership courses, then lets students specialize in their third and fourth years in one of ten areas such as Accounting, Finance, Marketing, Business Technology Management or Real Estate. Optional concentrations (for example Business Analytics or International Business), co-op and exchanges with partner business schools abroad are available. Students are admitted directly into first year.",
     officialProgramUrl:
@@ -230,7 +230,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 56,620.80 per year for international students (Land and Food Systems rate, CAD 1,769.40 per credit x 32 credits) and CAD 6,614.08 for Canadian students (CAD 206.69 per credit x 32 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 58,885.44 per year for international students (Land and Food Systems rate, CAD 1,840.17 per credit x 32 credits) and CAD 6,746.24 for Canadian students (CAD 210.82 per credit x 32 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Data Analytics at UBC Vancouver is a four-year Bachelor of Science in Food and Resource Economics from the Faculty of Land and Food Systems that combines applied economics with data analysis for food markets and natural resource conservation. Students learn coding in Python and R, data visualization, predictive analytics and causal inference, and use them to judge policies such as carbon taxes; co-op is available. Students are admitted directly into the BSc in Food and Resource Economics from secondary school; the first two years are shared with the Business and Markets major, and the Data Analytics courses follow in years three and four.",
     officialProgramUrl:
@@ -258,7 +258,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). The separate Bachelor of International Economics (BIE) has a higher rate. Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). The separate Bachelor of International Economics (BIE) has a higher rate. These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Economics at UBC Vancouver is a four-year Bachelor of Arts major taught by the Vancouver School of Economics, covering micro- and macroeconomics, econometrics and applied fields such as labour, trade, public policy, development and resource economics. Students learn to use quantitative methods and communicate economic analysis, with Honours, co-op and combined majors with Political Science, Philosophy, Statistics or Mathematics available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and apply to the Economics major, normally at the end of first year.",
     officialProgramUrl:
@@ -318,7 +318,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Forestry - Natural Resources rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Forestry - Natural Resources rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Forest Operations at UBC Vancouver is a four-year major in the Bachelor of Science in Natural Resources from the Faculty of Forestry and Environmental Stewardship that adds an operational focus to forest management, covering harvest and transportation planning, forest road design, slope stability and harvesting systems. It is accredited toward becoming a professional forester, offers specializations in Harvest Planning and Engineering or Commerce (Minor in Commerce), and with extra courses can lead toward a P.Eng.; field schools at UBC's research forests and co-op are part of the experience. Students are admitted directly into the BSc in Natural Resources and declare the major at the end of first year.",
     officialProgramUrl:
@@ -363,7 +363,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Interdisciplinary Studies (IDST) at UBC Vancouver is a Bachelor of Arts program in which students design their own cross-disciplinary course of study as an alternative to a department-based major, drawing on two of four categories: humanities, social sciences, creative and performing arts, and sciences. Students build a primary and a secondary focus in one category plus upper-level work in a second category, with the program chair's approval; co-op is available, but IDST cannot be combined with another major, minor or honours. This is not a direct-entry program: students are admitted to the Bachelor of Arts and apply to IDST once they reach third-year standing.",
     officialProgramUrl:
@@ -392,7 +392,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 62,337.60 per year for international students (International Economics rate, CAD 2,077.92 per credit x 30 credits) and CAD 9,921.30 for Canadian students (CAD 330.71 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 64,830.90 per year for international students (International Economics rate, CAD 2,161.03 per credit x 30 credits) and CAD 10,119.60 for Canadian students (CAD 337.32 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Bachelor of International Economics at UBC Vancouver is a four-year, full-time degree from the Vancouver School of Economics, offered with support from UBC Sauder, that focuses on international trade, international finance, development and environmental economics. Students follow a demanding cohort-based curriculum built on core courses from both schools, and co-op is available. Students are admitted directly into first year (about 100 seats per cohort), and a small number of second-year transfer places are offered only if space is available.",
     officialProgramUrl:
@@ -436,7 +436,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,199.66 per year for international students (Engineering rate, CAD 1,789.18 per credit x 37 credits) and CAD 7,647.53 for Canadian students (CAD 206.69 per credit x 37 credits; CAD 8,163.31 in years 2 to 5). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 68,847.38 per year for international students (Engineering rate, CAD 1,860.74 per credit x 37 credits) and CAD 7,800.34 for Canadian students (CAD 210.82 per credit x 37 credits; CAD 8,326.48 in years 2 to 5). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Manufacturing Engineering at UBC Vancouver is a four-year Bachelor of Applied Science (BASc), offered jointly by the Departments of Mechanical Engineering and Materials Engineering, that focuses on how products are made. Students take dedicated courses in manufacturing processes, production management and industrial automation, as well as digital modelling, additive manufacturing and composites, with hands-on work in manufacturing labs. This is not a direct-entry program: students complete a common first year in UBC Engineering and choose Manufacturing Engineering at the end of it.",
     officialProgramUrl:
@@ -465,7 +465,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Mathematics and Economics at UBC Vancouver is a four-year BSc combined major that pairs a solid base in pure and applied mathematics with economic theory and econometrics, taught by the Department of Mathematics and the Vancouver School of Economics. Students take courses such as intermediate microeconomics, probability and empirical economics, co-op is available, and a BA version of the combined major is offered through the Faculty of Arts. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc), apply for the Mathematics major after first year, and then apply to the Vancouver School of Economics near the end of second year.",
     officialProgramUrl:
@@ -510,7 +510,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Forestry - Natural Resources rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Forestry - Natural Resources rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Wood Products at UBC Vancouver is a four-year major in the Bachelor of Science in Natural Resources from the Faculty of Forestry and Environmental Stewardship that combines wood science, engineering and business to prepare graduates to run wood products manufacturing operations. After first-year math, physics and chemistry, students study wood and materials science and processing technologies, then analysis and optimization of manufacturing, with access to the Centre for Advanced Wood Processing and a final-year major project; a five-year co-op version is available. Students are admitted directly into the BSc in Natural Resources and declare the major at the end of first year.",
     officialProgramUrl:
@@ -555,7 +555,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,905.40 per year for international students (Design in Architecture, Landscape Architecture and Urbanism rate, CAD 1,730.18 per credit x 30 credits) and CAD 9,992.70 for Canadian students (CAD 333.09 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,981.40 per year for international students (Design in Architecture, Landscape Architecture and Urbanism rate, CAD 1,799.38 per credit x 30 credits) and CAD 10,192.50 for Canadian students (CAD 339.75 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Bachelor of Design in Architecture, Landscape Architecture, and Urbanism at UBC Vancouver is a four-year undergraduate degree from the School of Architecture and Landscape Architecture that explores design at every scale, from the body to the city. A core studio sequence, supported by courses in history, theory, media, technology and professional practice, is taught in small studios with design-build, study-abroad and co-op opportunities. It is not a professional architecture degree but prepares students for graduate professional programs and design careers; students are admitted directly into first year (about 50 places) through a UBC application plus a supplemental application.",
     officialProgramUrl:
@@ -584,7 +584,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Atmospheric Science at UBC Vancouver is a four-year BSc major in weather and climate, with a strong emphasis on computation, numerical modelling and data analysis applied to air quality, climate change, weather instruments and the atmospheric boundary layer. Students learn with the Earth Sciences Building's weather-instrument platform and hands-on labs, and the program has strong connections with Environment Canada; co-op is available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Atmospheric Science specialization at the end of first year.",
     officialProgramUrl:
@@ -612,7 +612,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Combined Major in Science at UBC Vancouver is a four-year BSc that gives a broad science education across three of five areas: Chemistry; Life Sciences; Earth and Environmental Sciences; Mathematical and Computational Sciences; and Physics and Astronomy. It stresses data handling, communication, labs and field work rather than research training, which suits students heading to professional schools such as medicine, education or law, or into science journalism; co-op is available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Combined Major in Science specialization at the end of first year.",
     officialProgramUrl:
@@ -640,7 +640,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Forestry - Natural Resources rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Forestry - Natural Resources rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Conservation at UBC Vancouver is a four-year major in the Bachelor of Science in Natural Resources, and the most popular program in the Faculty of Forestry and Environmental Stewardship, about protecting and managing wildlife, forests, rivers, oceans and land. Students combine natural and social sciences with policy, planning and quantitative tools, and after second year can choose the Science and Management specialization (with a semester-long Integrated Field School) or Global Perspectives (with an international or cultural experience); co-op and a thesis option are available. Students are admitted directly into the BSc in Natural Resources and declare the major at the end of first year.",
     officialProgramUrl:
@@ -684,7 +684,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Earth and Ocean Sciences at UBC Vancouver is a broad four-year BSc major covering the solid earth, oceans and atmosphere, from the planet's origins to today's environmental and resource issues. Students tailor their studies with courses in geology, geophysics, oceanography and atmospheric science, in areas such as mineral deposits, sedimentary geology, climate and palaeontology, and suitable course choices support Professional Geoscientist registration; honours and co-op are available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Earth and Ocean Sciences specialization at the end of first year.",
     officialProgramUrl:
@@ -744,7 +744,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,199.66 per year for international students (Engineering rate, CAD 1,789.18 per credit x 37 credits) and CAD 7,647.53 for Canadian students (CAD 206.69 per credit x 37 credits; CAD 8,163.31 in years 2 to 5). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 68,847.38 per year for international students (Engineering rate, CAD 1,860.74 per credit x 37 credits) and CAD 7,800.34 for Canadian students (CAD 210.82 per credit x 37 credits; CAD 8,326.48 in years 2 to 5). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Environmental Engineering at UBC Vancouver is a four-year Bachelor of Applied Science (BASc) that trains engineers in chemical, biological and civil engineering to protect and improve air, water, land and living systems. Students take an ecosystem approach and work on community-focused projects, preparing for work on clean air and water facilities, impact assessments, sustainability planning and environmental policy. This is not a direct-entry program: students complete a common first year in UBC Engineering and choose Environmental Engineering at the end of it. It is separate from the joint UNBC/UBC Environmental Engineering program.",
     officialProgramUrl:
@@ -789,7 +789,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Environmental Sciences at UBC Vancouver is a four-year interdisciplinary BSc that applies the physical, earth and ocean, and life sciences to problems such as pollution, resource use, climate change and species loss. Students concentrate in areas such as land, air and water or ecology and conservation, and everyone completes a two-term final-year project, either a team project with a community partner (major) or individual research (honours); co-op is available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Environmental Sciences specialization at the end of first year.",
     officialProgramUrl:
@@ -817,7 +817,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Forestry - Natural Resources rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Forestry - Natural Resources rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Forest Management at UBC Vancouver is a four-year major in the Bachelor of Science in Natural Resources from the Faculty of Forestry and Environmental Stewardship, about planning and managing forest lands for multiple uses such as timber, water, wildlife, range and recreation. It is accredited by the Canadian Forestry Accreditation Board toward becoming a professional forester, combines biological, physical and social sciences with fieldwork and field schools at UBC's research forests, ends with a fourth-year forest management plan course, and offers a Community and Indigenous Forestry concentration and co-op. Students are admitted directly into the BSc in Natural Resources and declare the major at the end of first year.",
     officialProgramUrl:
@@ -845,7 +845,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Forestry - Natural Resources rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Forestry - Natural Resources rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Forest Sciences at UBC Vancouver is a four-year major in the Bachelor of Science in Natural Resources from the Faculty of Forestry and Environmental Stewardship for students interested in the biology and dynamics of forest ecosystems, from wildlife, fire, insects and disease to soils, tree genetics and regeneration. After a strong science core, students choose a concentration by third year (such as genetics/genomics, forest ecology and management, biodiversity conservation, international forestry or geomatics), with extensive lab and field work, an honours thesis option and co-op. Students are admitted directly into the BSc in Natural Resources and declare the major at the end of first year.",
     officialProgramUrl:
@@ -889,7 +889,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Geographical Sciences at UBC Vancouver is a four-year BSc major on how life, including human societies, interacts with the Earth's atmosphere, water and landforms. Students complete at least two of five upper-year concentrations (biogeography, climatology, geographic information science, geomorphology and hydrology), with field trips in nearly all upper-level courses and a field course with a multi-day field camp; co-op is available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Geographical Sciences specialization at the end of first year.",
     officialProgramUrl:
@@ -933,7 +933,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Geography: Environment and Sustainability at UBC Vancouver is a four-year Bachelor of Arts major from the Department of Geography that looks at how physical, ecological, economic, socio-cultural and political systems together shape the world and its future. Students take core courses in environment and society and in earth and climate systems, then an upper-level environmental concentration and research-and-methods courses, with co-op available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and can declare the major after completing 27 credits.",
     officialProgramUrl:
@@ -962,7 +962,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Geography: Human Geography at UBC Vancouver is a four-year Bachelor of Arts major that studies how people use and experience the world, from nature-society relations and place and identity to the spatial basis of economies and cities. Upper-level courses are organized around three themes (cultures and places, cities and globalization, and nature and society) plus research and methods, and Honours and co-op are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and can declare the major after completing 27 credits.",
     officialProgramUrl:
@@ -991,7 +991,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Geology at UBC Vancouver is a four-year BSc on the Earth's origin, structure and evolution and the minerals, rocks and fluids it is made of, with field work and experiential learning at its core. It is offered as a Major in Geology or an Honours in Geological Sciences, both built to provide the courses needed for professional geoscience accreditation, and co-op is available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Geology specialization at the end of first year.",
     officialProgramUrl:
@@ -1019,7 +1019,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Geophysics at UBC Vancouver is a four-year BSc that applies physics, mathematics and chemistry to understand the Earth's structure, subsurface and dynamic behaviour, with strong training in computation and data analysis. Students choose science electives from geophysics, math, physics, geology, astronomy, oceanography and chemistry, can follow an honours route toward research, and can qualify for Professional Geoscientist registration with suitable courses; co-op is available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Geophysics specialization at the end of first year.",
     officialProgramUrl:
@@ -1047,7 +1047,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition depends on the faculty you start in: for international students CAD 56,620.80 in Land and Food Systems (CAD 1,769.40 per credit x 32 credits), CAD 53,082.00 in Science or CAD 51,530.40 in Arts (30 credits); for Canadian students CAD 6,614.08 in Land and Food Systems or CAD 6,200.70 in Science or Arts (CAD 206.69 per credit). Global Resource Systems itself is a Land and Food Systems degree. Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition depends on the faculty you start in: for international students CAD 58,885.44 in Land and Food Systems (CAD 1,840.17 per credit x 32 credits), CAD 55,205.10 in Science or CAD 53,591.40 in Arts (30 credits); for Canadian students CAD 6,746.24 in Land and Food Systems or CAD 6,324.60 in Science or Arts (CAD 210.82 per credit). Global Resource Systems itself is a Land and Food Systems degree. These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Global Resource Systems at UBC Vancouver is a four-year Bachelor of Science from the Faculty of Land and Food Systems for students who want to tackle resource problems with a global, interdisciplinary approach. In third and fourth year students design their own path by choosing a resource specialization (such as sustainable agriculture, food security, global health or international development) and a world region (Africa, Asia Pacific, Europe or the Americas), with a required language, regional coursework and an international experience abroad. This is not a direct-entry program: students complete first year in Land and Food Systems, Arts or Science and then apply to GRS to start in second or third year.",
     officialProgramUrl:
@@ -1076,7 +1076,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 58,390.20 per year for international students (Indigenous Land Stewardship rate, CAD 1,769.40 per credit x 33 credits) and CAD 6,820.77 for Canadian students (CAD 206.69 per credit x 33 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 60,725.61 per year for international students (Indigenous Land Stewardship rate, CAD 1,840.17 per credit x 33 credits) and CAD 6,957.06 for Canadian students (CAD 210.82 per credit x 33 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Indigenous Land Stewardship at UBC Vancouver is a four-year, cohort-based bachelor's degree from the Faculty of Forestry and Environmental Stewardship that prepares Indigenous students and allies for land stewardship work with and for Indigenous communities and Nations. Taught by Indigenous scholars, allies, Elders and knowledge keepers, it bridges Indigenous and Western knowledge in areas such as ecology, law and governance, GIS and mapping, business management and community capacity building, and includes land-based field courses. Most courses can be taken in person or online from your home community, and students are admitted directly from secondary school (or as transfer or mid-career students) with a separate positionality statement.",
     officialProgramUrl:
@@ -1105,7 +1105,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Integrated Sciences at UBC Vancouver is a four-year BSc for students whose interests cross disciplines: once admitted, you design your own upper-year curriculum bridging at least two fields, with help from an assigned faculty mentor. Your course plan is combined with small, team-taught Integrated Sciences (ISCI) core courses built around active learning, discussion and collaborative research; honours and co-op are available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Integrated Sciences specialization at the end of first year.",
     officialProgramUrl:
@@ -1133,7 +1133,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Oceanography at UBC Vancouver studies the physical, chemical and biological workings of the ocean, the sea floor and the ocean's links to climate, fisheries and coastal communities. At the undergraduate level it is offered as an Honours in Fisheries Oceanography or as a combined major or honours with Biology, Chemistry, Physics, Microbiology and Immunology or another science (students with broader interests can choose the Earth and Ocean Sciences major); co-op is available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for an oceanography specialization at the end of first year.",
     officialProgramUrl:
@@ -1178,7 +1178,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 56,620.80 per year for international students (Land and Food Systems rate, CAD 1,769.40 per credit x 32 credits) and CAD 6,614.08 for Canadian students (CAD 206.69 per credit x 32 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 58,885.44 per year for international students (Land and Food Systems rate, CAD 1,840.17 per credit x 32 credits) and CAD 6,746.24 for Canadian students (CAD 210.82 per credit x 32 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Sustainable Agriculture and Environment at UBC Vancouver is a four-year major in the Bachelor of Science in Applied Biology from the Faculty of Land and Food Systems, applying soil, plant and agro-ecological science to grow food sustainably while conserving land and ecosystem services. Students can focus on agricultural production, integrated agro-ecosystem management, plant science or soil science, gain hands-on experience at the UBC Farm, and can choose honours or co-op. Graduates can work toward designations such as Professional Agrologist or Registered Professional Biologist, and students are admitted directly from secondary school into the BSc in Applied Biology.",
     officialProgramUrl:
@@ -1207,7 +1207,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Urban Forestry rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Urban Forestry rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Urban Forestry at UBC Vancouver is a four-year Bachelor of Urban Forestry, the first undergraduate degree in Canada dedicated to planning and managing urban green spaces, taught with the School of Architecture and Landscape Architecture. The curriculum covers climate change and sustainability, forest health and management, urban ecology, and recreation and human wellbeing, with skills in data analysis, planning, policy and communication, field courses in the Vancouver area and optional minors in Urban Greenspace Management or Landscape and Recreation Planning; co-op is available. Students are admitted directly from secondary school or after at least 24 post-secondary credits.",
     officialProgramUrl:
@@ -1236,7 +1236,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Urban Studies at UBC Vancouver is a four-year Bachelor of Arts major offered jointly by the Department of Geography and the School of Community and Regional Planning, preparing students for urban-oriented careers in planning, policy, development and community work. Students take core methods courses and a two-part community-engaged capstone, plus 30 credits across five focus areas (Indigenous urban life, the nature of cities, globalizing cities, technology and cities, and cities and communities), with optional co-op. This is not a direct-entry program: admission is limited to current UBC Bachelor of Arts students, who normally apply at the end of first year to start the major in second year.",
     officialProgramUrl:
@@ -1281,7 +1281,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,199.66 per year for international students (Engineering rate, CAD 1,789.18 per credit x 37 credits) and CAD 7,647.53 for Canadian students (CAD 206.69 per credit x 37 credits; CAD 8,163.31 in years 2 to 5). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 68,847.38 per year for international students (Engineering rate, CAD 1,860.74 per credit x 37 credits) and CAD 7,800.34 for Canadian students (CAD 210.82 per credit x 37 credits; CAD 8,326.48 in years 2 to 5). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Biomedical Engineering at UBC Vancouver is a four-year Bachelor of Applied Science (BASc), offered with the Faculty of Medicine, that tackles problems where human biology and engineering design meet, building the skills to make discoveries and inventions that promote health. In third year students specialize in one of four streams (biomechanics and biomaterials, cellular and molecular bioengineering, biomedical systems and signals, or biomedical informatics), and co-op is available. This is not a direct-entry program: students apply to UBC Engineering and then for the Biomedical Engineering program after first year, and those aiming for it are encouraged to request the limited Pre-Biomedical Engineering first-year timetable.",
     officialProgramUrl:
@@ -1310,7 +1310,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,199.66 per year for international students (Engineering rate, CAD 1,789.18 per credit x 37 credits) and CAD 7,647.53 for Canadian students (CAD 206.69 per credit x 37 credits; CAD 8,163.31 in years 2 to 5). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 68,847.38 per year for international students (Engineering rate, CAD 1,860.74 per credit x 37 credits) and CAD 7,800.34 for Canadian students (CAD 210.82 per credit x 37 credits; CAD 8,326.48 in years 2 to 5). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Chemical Engineering at UBC Vancouver is a four-year Bachelor of Applied Science (BASc) that combines the physical and chemical sciences with mathematics, process engineering, design and economics. Students learn to design, build and operate the industrial processes behind products from energy, food and fertilizers to pharmaceuticals, plastics and paper, with an emphasis on pollution prevention, and co-op (typically five four-month placements) is available. This is not a direct-entry program: students complete a common first year in UBC Engineering and choose Chemical Engineering at the end of it. Completing WRDS 150 or another first-year English course before second year avoids a possible extra year.",
     officialProgramUrl:
@@ -1339,7 +1339,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,199.66 per year for international students (Engineering rate, CAD 1,789.18 per credit x 37 credits) and CAD 7,647.53 for Canadian students (CAD 206.69 per credit x 37 credits; CAD 8,163.31 in years 2 to 5). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 68,847.38 per year for international students (Engineering rate, CAD 1,860.74 per credit x 37 credits) and CAD 7,800.34 for Canadian students (CAD 210.82 per credit x 37 credits; CAD 8,326.48 in years 2 to 5). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Chemical and Biological Engineering at UBC Vancouver is a four-year Bachelor of Applied Science (BASc) that pairs training in the physical sciences and mathematics with biotechnology, bioprocess engineering and the life sciences. It includes an eight-month biological process design project, and co-op (typically five four-month placements) is available. This is not a direct-entry program: students complete a common first year in UBC Engineering and choose Chemical and Biological Engineering at the end of it.",
     officialProgramUrl:
@@ -1368,7 +1368,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,199.66 per year for international students (Engineering rate, CAD 1,789.18 per credit x 37 credits) and CAD 7,647.53 for Canadian students (CAD 206.69 per credit x 37 credits; CAD 8,163.31 in years 2 to 5). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 68,847.38 per year for international students (Engineering rate, CAD 1,860.74 per credit x 37 credits) and CAD 7,800.34 for Canadian students (CAD 210.82 per credit x 37 credits; CAD 8,326.48 in years 2 to 5). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Civil Engineering at UBC Vancouver is a four-year Bachelor of Applied Science (BASc) about planning, designing, building and maintaining the built environment. After core courses in mechanics, fluids and structures, students study environmental, geotechnical, hydraulics, structural and transportation engineering, with a final-year group design project; co-op is available. This is not a direct-entry program: students complete a common first year in UBC Engineering and choose Civil Engineering at the end of it.",
     officialProgramUrl:
@@ -1397,7 +1397,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,199.66 per year for international students (Engineering rate, CAD 1,789.18 per credit x 37 credits) and CAD 7,647.53 for Canadian students (CAD 206.69 per credit x 37 credits; CAD 8,163.31 in years 2 to 5). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 68,847.38 per year for international students (Engineering rate, CAD 1,860.74 per credit x 37 credits) and CAD 7,800.34 for Canadian students (CAD 210.82 per credit x 37 credits; CAD 8,326.48 in years 2 to 5). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Computer Engineering at UBC Vancouver is a four-year Bachelor of Applied Science (BASc) from the Department of Electrical and Computer Engineering that teaches how to design, develop and test computer hardware, software, networks and protocols. A Minor in Honours Mathematics option and co-op are available. This is not a direct-entry program: students complete a common first year in UBC Engineering and choose Computer Engineering at the end of it.",
     officialProgramUrl:
@@ -1426,7 +1426,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Computer Science (BA) at UBC Vancouver is a four-year Bachelor of Arts that gives a thorough grounding in software design and computing topics such as databases, operating systems, security and web development, combined with the Faculty of Arts degree requirements instead of the Science ones. It suits students whose other interests lie in the arts and social sciences rather than the lab sciences, and co-op is available. This is not a direct-entry program: students are admitted to the Faculty of Arts (BA) and apply to the Computer Science major after completing CPSC 110 (or 107), CPSC 121 and CPSC 210.",
     officialProgramUrl:
@@ -1454,7 +1454,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "UBC Vancouver's four-year Bachelor of Science in Computer Science builds a strong foundation in software design, algorithms and core computing topics such as databases, operating systems, security and machine learning, alongside general Science requirements. Students can add options such as Software Engineering or the Artificial Intelligence option introduced in 2026, and co-op and honours routes are available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Computer Science specialization at the end of first year.",
     officialProgramUrl:
@@ -1483,7 +1483,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Data Science at UBC Vancouver is an interdisciplinary four-year BSc major, offered jointly by the Departments of Computer Science and Statistics, that covers programming, statistical modelling, machine learning and data visualization. It places strong emphasis on ethical, transparent and reproducible data practice and on communicating results clearly, and co-op is available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply to the Data Science major at the end of first year.",
     officialProgramUrl:
@@ -1512,7 +1512,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,199.66 per year for international students (Engineering rate, CAD 1,789.18 per credit x 37 credits) and CAD 7,647.53 for Canadian students (CAD 206.69 per credit x 37 credits; CAD 8,163.31 in years 2 to 5). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 68,847.38 per year for international students (Engineering rate, CAD 1,860.74 per credit x 37 credits) and CAD 7,800.34 for Canadian students (CAD 210.82 per credit x 37 credits; CAD 8,326.48 in years 2 to 5). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Electrical Engineering at UBC Vancouver is a four-year Bachelor of Applied Science (BASc) from the Department of Electrical and Computer Engineering, covering electronics, circuit analysis, electromagnetics, signals and power systems and finishing with an industry-style capstone design project. Optional streams include Biomedical Engineering, Nanotechnology & Microsystems and Electrical Energy Systems, and co-op is available. This is not a direct-entry program: students complete a common first year in UBC Engineering and choose Electrical Engineering at the end of it.",
     officialProgramUrl:
@@ -1541,7 +1541,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "5 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,199.66 per year for international students (Engineering rate, CAD 1,789.18 per credit x 37 credits) and CAD 7,647.53 for Canadian students (CAD 206.69 per credit x 37 credits; CAD 8,163.31 in years 2 to 5). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 68,847.38 per year for international students (Engineering rate, CAD 1,860.74 per credit x 37 credits) and CAD 7,800.34 for Canadian students (CAD 210.82 per credit x 37 credits; CAD 8,326.48 in years 2 to 5). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Engineering Physics at UBC Vancouver is a five-year Bachelor of Applied Science (BASc), one of UBC's most competitive programs, that combines advanced math and physics with computer science, electrical and mechanical engineering and extensive project-based design. In second year students choose an Electrical, Mechanical or Mechatronics specialty, and co-op work terms are built into the curriculum, preparing graduates for research and new-technology roles. This is not a direct-entry program: students complete the common first year in UBC Engineering, then apply to Engineering Physics (including an in-person interview) and spend four more years in the program.",
     officialProgramUrl:
@@ -1570,7 +1570,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,199.66 per year for international students (Engineering rate, CAD 1,789.18 per credit x 37 credits) and CAD 7,647.53 for Canadian students (CAD 206.69 per credit x 37 credits; CAD 8,163.31 in years 2 to 5). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 68,847.38 per year for international students (Engineering rate, CAD 1,860.74 per credit x 37 credits) and CAD 7,800.34 for Canadian students (CAD 210.82 per credit x 37 credits; CAD 8,326.48 in years 2 to 5). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Geological Engineering at UBC Vancouver is a four-year Bachelor of Applied Science (BASc), an interdisciplinary program advised through the Department of Earth, Ocean and Atmospheric Sciences, that assesses the ground and landscapes where dams, mines, roads, pipelines and other projects are planned. It covers geotechnology for construction, environmental protection, energy and water supply, mining and natural hazard management, with field schools and fieldwork, and co-op is available. This is not a direct-entry program: students complete a common first year in UBC Engineering and choose Geological Engineering at the end of it.",
     officialProgramUrl:
@@ -1599,7 +1599,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,199.66 per year for international students (Engineering rate, CAD 1,789.18 per credit x 37 credits) and CAD 7,647.53 for Canadian students (CAD 206.69 per credit x 37 credits; CAD 8,163.31 in years 2 to 5). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 68,847.38 per year for international students (Engineering rate, CAD 1,860.74 per credit x 37 credits) and CAD 7,800.34 for Canadian students (CAD 210.82 per credit x 37 credits; CAD 8,326.48 in years 2 to 5). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Integrated Engineering at UBC Vancouver is a four-year Bachelor of Applied Science (BASc) that gives a broad, multi-disciplinary engineering foundation instead of a single narrow specialty. It emphasizes team-based design through three full-year project courses, and students build primary and secondary disciplines through 18 credits of technical electives in third and fourth year; a co-op option extends the degree to five years. This is not a direct-entry program: students complete a common first year in UBC Engineering and choose Integrated Engineering at the end of it.",
     officialProgramUrl:
@@ -1628,7 +1628,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,199.66 per year for international students (Engineering rate, CAD 1,789.18 per credit x 37 credits) and CAD 7,647.53 for Canadian students (CAD 206.69 per credit x 37 credits; CAD 8,163.31 in years 2 to 5). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 68,847.38 per year for international students (Engineering rate, CAD 1,860.74 per credit x 37 credits) and CAD 7,800.34 for Canadian students (CAD 210.82 per credit x 37 credits; CAD 8,326.48 in years 2 to 5). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Materials Engineering at UBC Vancouver is a four-year Bachelor of Applied Science (BASc) about how metals, ceramics, polymers and composites are characterized, processed and used in design. By fourth year students apply this to process design and materials selection, and an optional co-op adds twenty months of work experience in the last three years. This is not a direct-entry program: students complete a common first year in UBC Engineering and choose Materials Engineering at the end of it.",
     officialProgramUrl:
@@ -1657,7 +1657,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,199.66 per year for international students (Engineering rate, CAD 1,789.18 per credit x 37 credits) and CAD 7,647.53 for Canadian students (CAD 206.69 per credit x 37 credits; CAD 8,163.31 in years 2 to 5). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 68,847.38 per year for international students (Engineering rate, CAD 1,860.74 per credit x 37 credits) and CAD 7,800.34 for Canadian students (CAD 210.82 per credit x 37 credits; CAD 8,326.48 in years 2 to 5). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Mechanical Engineering at UBC Vancouver is a four-year Bachelor of Applied Science (BASc) that combines hands-on activities with traditional academic teaching to build both the practical and analytical skills engineers need. Students can follow an option in Aerospace, Biomechanics & Mechanical Devices, Energy & Environment, Mechatronics, or Naval Architecture & Marine Engineering, and co-op is available. This is not a direct-entry program: students complete a common first year in UBC Engineering and choose Mechanical Engineering at the end of it.",
     officialProgramUrl:
@@ -1686,7 +1686,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 66,199.66 per year for international students (Engineering rate, CAD 1,789.18 per credit x 37 credits) and CAD 7,647.53 for Canadian students (CAD 206.69 per credit x 37 credits; CAD 8,163.31 in years 2 to 5). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 68,847.38 per year for international students (Engineering rate, CAD 1,860.74 per credit x 37 credits) and CAD 7,800.34 for Canadian students (CAD 210.82 per credit x 37 credits; CAD 8,326.48 in years 2 to 5). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Mining Engineering at UBC Vancouver is a four-year Bachelor of Applied Science (BASc) that covers mining, mineral processing and mine waste management. Alongside the engineering, students study health and safety, economics, and environmental and social issues, with hands-on work in the Coal & Mineral Processing Lab, and co-op is available. This is not a direct-entry program: students complete a common first year in UBC Engineering and choose Mining Engineering at the end of it.",
     officialProgramUrl:
@@ -1763,7 +1763,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Biochemistry at UBC Vancouver is a four-year BSc that studies the chemical processes inside living things, from proteins, carbohydrates and lipids to the metabolic pathways of the human body. Based in the Life Sciences Centre and run by a department in the Faculty of Medicine, it includes hands-on upper-year lab courses and is offered as a major, honours, or combined major/honours with Chemistry, with co-op available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Biochemistry specialization at the end of first year.",
     officialProgramUrl:
@@ -1791,7 +1791,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Biology at UBC Vancouver is a four-year BSc, run jointly by the Departments of Botany and Zoology, that covers living things from microbes and plants to animals and the ecosystems they depend on. Beyond the major, students can pursue honours streams such as Animal, Cell and Developmental, Conservation, Ecology, Evolutionary, Marine or Plant Biology, or combine Biology with Chemistry, Computer Science or Oceanography; co-op is available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Biology specialization at the end of first year.",
     officialProgramUrl:
@@ -1819,7 +1819,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "5 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Years 2 and 3 are taken at BCIT, so check BCIT for the fees that apply to those years. Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). Years 2 and 3 are taken at BCIT, so check BCIT for the fees that apply to those years. These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Biotechnology is a five-year Honours BSc offered jointly by UBC and the British Columbia Institute of Technology (BCIT), combining UBC teaching in microbiology, immunology, cell and plant biology, bioinformatics and chemistry with BCIT's hands-on lab training and courses in business communication, accounting and marketing. Students complete first year at UBC, spend the second and third years at BCIT, then return to UBC for the final two years; co-op work terms are mandatory, and the degree is awarded jointly by both institutions. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Biotechnology Honours specialization at the end of first year; enrolment is limited.",
     officialProgramUrl:
@@ -1848,7 +1848,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Cellular, Anatomical and Physiological Sciences (CAPS) at UBC Vancouver is a four-year BSc on how the human body is built and how it works, with courses on the nervous, endocrine, cardiovascular, respiratory, renal and gastrointestinal systems. Offered by the Department of Cellular and Physiological Sciences in the Faculty of Medicine, it is available as a major or as a small, highly competitive honours program built around a research thesis, and co-op is available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the CAPS Major at the end of first year; Honours needs a separate application before third year.",
     officialProgramUrl:
@@ -1877,7 +1877,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 56,620.80 per year for international students (Land and Food Systems rate, CAD 1,769.40 per credit x 32 credits) and CAD 6,614.08 for Canadian students (CAD 206.69 per credit x 32 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 58,885.44 per year for international students (Land and Food Systems rate, CAD 1,840.17 per credit x 32 credits) and CAD 6,746.24 for Canadian students (CAD 210.82 per credit x 32 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Food, Nutrition, and Health at UBC Vancouver is a four-year Bachelor of Science from the Faculty of Land and Food Systems that looks at food production, food security and the role of nutrition in preventing disease. It is the most flexible FNH major, letting students build their own mix of food science and nutrition courses and electives, with access to the culinary, sensory and clinical nutrition labs in the FNH building, plus co-op, minors and dual-degree options. It is a common preparation for health professional programs such as medicine, dentistry, nursing or midwifery, and students are admitted directly from secondary school.",
     officialProgramUrl:
@@ -1921,7 +1921,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Microbiology and Immunology at UBC Vancouver is a four-year BSc covering bacteria, fungi and viruses, the immune system and the microbiome, and their roles in human and environmental health. Students build lab skills in cell culture, genomics and data science, can concentrate in areas such as virology or environmental microbiology, and can combine the subject with Computer Science or Oceanography; honours and co-op are available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Microbiology and Immunology specialization at the end of first year.",
     officialProgramUrl:
@@ -1949,7 +1949,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Neuroscience at UBC Vancouver is a four-year BSc major on the brain and nervous system, offered jointly by the Departments of Cellular and Physiological Sciences (Medicine), Zoology (Science) and Psychology (Arts). Students choose a Cellular & Molecular or a Behavioural & Cognitive emphasis, build data science skills throughout, and can complete a year-long research capstone in a campus lab; co-op is available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Neuroscience specialization at the end of first year.",
     officialProgramUrl:
@@ -1977,7 +1977,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Pharmacology at UBC Vancouver is a four-year BSc on how drugs act on living systems, with a strong lab focus: students learn whole-animal, isolated-tissue, biochemical and chemical techniques along with experimental design, data analysis and scientific writing. Taught by the Department of Anesthesiology, Pharmacology and Therapeutics, it is offered as a major or honours, either of which can include 12 to 16 months of co-op, and it differs from UBC's Pharmaceutical Sciences and PharmD programs by focusing on drug mechanisms and pre-clinical research. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Pharmacology specialization at the end of first year.",
     officialProgramUrl:
@@ -2005,7 +2005,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Biophysics at UBC Vancouver is a four-year Combined Honours BSc that applies the concepts and quantitative tools of physics and mathematics to living systems, from molecules and cells to whole organisms. Students build a physics core and choose a biological sub-field (molecular and cell biology, macrobiology or applied biology); it is offered only as honours, is aimed at graduate or professional school, and co-op is available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Biophysics Combined Honours specialization at the end of first year.",
     officialProgramUrl:
@@ -2065,7 +2065,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Kinesiology rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Kinesiology rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Bachelor of Kinesiology at UBC Vancouver is a four-year, 120-credit degree from the School of Kinesiology covering human movement, health and wellbeing through a core in active health, biomechanics, anatomy, physiology, motor learning, psychology and sociology. Students then specialize in one of three options: Neuromechanical and Physiological Sciences, Social and Behavioural Sciences, or Multidisciplinary Science, with labs, research and community-based learning along the way. Students are admitted directly from secondary school through a broad-based admission process.",
     officialProgramUrl:
@@ -2094,7 +2094,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Marine Biology at UBC Vancouver is an Honours specialization within the four-year Biology BSc, taught by the Departments of Botany and Zoology, combining marine-focused biology and oceanography courses with a final-year research project. Students can also take marine field courses at the Bamfield Marine Sciences Centre on Vancouver Island, including a four-month fall immersion program. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc), enter a Biology specialization after first year, and then apply to the Marine Biology Honours specialization.",
     officialProgramUrl:
@@ -2155,7 +2155,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Statistics at UBC Vancouver is a four-year BSc about collecting, organizing and analyzing data, built on mathematics, probability and computing, with courses such as regression modelling and the design of experiments. Students add a nine-credit thematic concentration in an area such as computer science, economics, life sciences, commerce or the social sciences, and the program is offered as a major or honours (including combined honours), with co-op available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Statistics specialization at the end of first year.",
     officialProgramUrl:
@@ -2183,7 +2183,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Physics at UBC Vancouver is a four-year BSc that studies matter, energy and how they interact, from subatomic particles to the structure of the universe, combining mechanics, electromagnetism, lab work and strong mathematics and computing. It is offered as a major or honours, with combined honours in Physics and Astronomy, Physics and Mathematics or Chemical Physics, and co-op is available; TRIUMF, Canada's particle accelerator centre, is on campus. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Physics specialization at the end of first year.",
     officialProgramUrl:
@@ -2227,7 +2227,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Anthropology at UBC Vancouver is a four-year Bachelor of Arts major in the comparative study of human societies and cultures, past and present, from First Nations in Canada to peoples of Asia, the Pacific and Latin America. The department's undergraduate program has three streams (socio-cultural anthropology, archaeology and bioarchaeology, and museology and visual anthropology), hands-on learning draws on UBC's Museum of Anthropology, and Honours and co-op are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the Anthropology major once they reach second-year standing.",
     officialProgramUrl:
@@ -2256,7 +2256,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Asian Area Studies at UBC Vancouver is a four-year Bachelor of Arts major from the Department of Asian Studies on the history, literary and religious traditions, cultures and languages of East Asia (China, Japan and Korea) and South and West Asia. The 48-credit major combines ASIA courses with 12 credits of one Asian language, such as Mandarin, Japanese, Korean, Punjabi, Hindi-Urdu, Sanskrit or Persian, and Honours and co-op are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major after completing 27 credits, with no prerequisite courses.",
     officialProgramUrl:
@@ -2285,7 +2285,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Canadian Studies at UBC Vancouver is an interdisciplinary Bachelor of Arts major that looks at how the humanities and social sciences have shaped understanding of Canada, with courses from departments such as history, political science, geography, anthropology, sociology and film. Students take upper-level courses in three of five areas (culture, geography, history, politics and economics, and society), CDST 350 in third year and the CDST 450 senior seminar in fourth year. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major once they reach second-year standing, ideally after talking with the program chair.",
     officialProgramUrl:
@@ -2330,7 +2330,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Fine Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Fine Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Creative Writing at UBC Vancouver is a Bachelor of Fine Arts major from the School of Creative Writing, taught as a two-year studio program of writing workshops in genres such as fiction, poetry, creative nonfiction, screenwriting, stage plays, writing for children, graphic forms, new media and literary translation. Majors complete 36 credits of 400-level workshops in at least four genres, can combine Creative Writing with another subject as a double major, and co-op is available. This is not a direct-entry program: students first complete about two years of university study (54 credits), then apply with a writing portfolio for entry in third year, and places are strictly limited.",
     officialProgramUrl:
@@ -2375,7 +2375,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Combined Major in Economics and Political Science at UBC Vancouver is a four-year BA, taught by the Vancouver School of Economics and the Department of Political Science, that pairs intermediate micro- and macroeconomics and econometrics with the study of politics. Students complete at least 33 credits of economics, including a senior research seminar, and 30 credits of political science, with an optional Politics, Policy and Administration focus. This is not a direct-entry program: students are admitted to the Faculty of Arts (BA), declare a Political Science major, and apply to Economics for the combined major, normally once they have 27 credits.",
     officialProgramUrl:
@@ -2404,7 +2404,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "English at UBC Vancouver is a four-year Bachelor of Arts major from the Department of English Language and Literatures, with three emphases: Literature, Language, or Language and Literature. Students study writing in English from medieval riddles to contemporary literature, along with the history, structure and rhetoric of the English language; Honours and co-op are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major and emphasis once they reach second-year standing.",
     officialProgramUrl:
@@ -2433,7 +2433,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "First Nations and Indigenous Studies at UBC Vancouver is an interdisciplinary Bachelor of Arts major on the histories, contemporary realities and political concerns of Indigenous peoples in Canada and beyond. Students take core FNIS courses alongside approved courses from other departments and, in fourth year, complete a 6-credit research practicum in partnership with an Indigenous organization; co-op is available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major once they reach second-year standing.",
     officialProgramUrl:
@@ -2462,7 +2462,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Gender, Race, Sexuality and Social Justice at UBC Vancouver is an interdisciplinary Bachelor of Arts major from the Institute for Gender, Race, Sexuality and Social Justice that draws on the social sciences, humanities, science, education and law to examine local and global social justice issues. Areas of study include critical race theory, ethnic and Indigenous studies, media studies, feminist politics and methodologies, and sexuality, and co-op is available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and declare the 42-credit major after completing 27 credits.",
     officialProgramUrl:
@@ -2491,7 +2491,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "History at UBC Vancouver is a four-year Bachelor of Arts major with courses on Asian, Canadian, European, Latin American and American history and themes such as culture, environment, politics, society, world history and the history of science. Majors complete 30 upper-level credits, including pre-modern history and a final-year seminar, and Honours programs (including Honours in History with International Relations) are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and can declare the History major once they reach second-year standing.",
     officialProgramUrl:
@@ -2520,7 +2520,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "International Relations at UBC Vancouver is an interdisciplinary Bachelor of Arts major that combines economics, history, political science and other disciplines with the study of a language other than English to examine diplomacy, security, the global economy and development. The 60-credit major includes 12 credits in one language other than English and upper-level courses and seminars across these fields, many students go on exchange, and honours routes run through History or Political Science. This is not a direct-entry program: students are admitted to the Bachelor of Arts, complete prerequisites in their first two years and apply to the major, which has limited space, for entry in third year.",
     officialProgramUrl:
@@ -2565,7 +2565,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Linguistics at UBC Vancouver is a four-year Bachelor of Arts major in the systematic study of how language works, from sound systems (phonetics and phonology) to form and meaning (morphology, syntax and semantics) and how languages change over time. Students analyze data from languages of contrasting structure, such as Cantonese, local First Nations languages and Haitian Creole, and complete 6 credits in a language other than English; Honours and co-op are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and can declare the major after completing 27 credits.",
     officialProgramUrl:
@@ -2594,7 +2594,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Media Studies rate, CAD 1,717.68 per credit x 30 credits) and CAD 8,252.40 for Canadian students (Media Studies rate, CAD 275.08 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Media Studies rate, CAD 1,786.38 per credit x 30 credits) and CAD 8,417.40 for Canadian students (Media Studies rate, CAD 280.58 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Bachelor of Media Studies at UBC Vancouver is a four-year, cohort-based degree that combines media theory, research and hands-on production, drawing on art history and visual art, creative writing, journalism, cinema and film production, computer science, information studies, English and German studies. Students take program-only MDIA studio courses with community partners and specialize in one focus area (information design, visual or narrative), with co-op and study abroad possible in third year. This is a direct-entry program with limited seats: students apply to UBC with the BMS as their first choice and submit a supplemental application with two original media works, or transfer into the Year 2 cohort.",
     officialProgramUrl:
@@ -2623,7 +2623,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Philosophy at UBC Vancouver is a four-year Bachelor of Arts major that trains students to analyze and build arguments on questions from knowledge, mind and ethics to technology and public policy, with strengths in philosophy of mind and science, ethics, political philosophy, aesthetics and feminist philosophy. Majors complete 42 credits covering symbolic logic, value theory, epistemology and metaphysics, history of philosophy and a research seminar, and Honours, combined majors with Economics or Political Science, and co-op are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and can declare the Philosophy major in second year.",
     officialProgramUrl:
@@ -2652,7 +2652,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Political Science at UBC Vancouver is a four-year Bachelor of Arts major on how collective decisions are made and power is exercised, with sub-fields in Canadian politics, comparative politics, international relations, political behaviour, political theory and public policy. Students can follow the general major or a Politics, Policy and Administration area of focus, and Honours, combined majors with Economics or Philosophy, and co-op are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and can declare the major once they reach second-year standing (27 credits).",
     officialProgramUrl:
@@ -2681,7 +2681,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Psychology at UBC Vancouver is a four-year Bachelor of Arts major in the scientific study of behaviour, covering behavioural neuroscience, cognitive science, clinical and health, developmental, social and personality psychology, and quantitative methods. Every major carries out a research project in the second-year methods course PSYC 217, the department has more than 45 research labs, and Honours and co-op are available; a separate BSc in Psychology is offered through the Faculty of Science. This is not a direct-entry program: students are admitted to the Bachelor of Arts and can declare the Psychology major, with no minimum grade requirement, once they reach second-year standing (27 credits).",
     officialProgramUrl:
@@ -2710,7 +2710,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Sociology at UBC Vancouver is a four-year Bachelor of Arts major on how society shapes human behaviour and how people shape society, covering topics such as inequality, gender and sexuality, race and ethnicity, crime, immigration and families. Majors take research methods, social statistics, classical and contemporary theory and a Canadian society course, and Honours (applied for in third year) and co-op are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the Sociology major once they reach second-year standing.",
     officialProgramUrl:
@@ -2739,7 +2739,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Fine Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Fine Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Visual Art at UBC Vancouver is a four-year Bachelor of Fine Arts from the Department of Art History, Visual Art and Theory that combines studio practice with critical theory and art history. Students work in at least four media areas, from digital art, photography and painting to drawing, sculpture and print media, and Honours and co-op are available. Admission is competitive (about 300 applications for 20 places): students apply to the BFA through UBC and send a portfolio and written statement to the department, and can enter directly from high school or transfer into Year 2 or 3.",
     officialProgramUrl:
@@ -2768,7 +2768,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Ancient Mediterranean and Near Eastern Studies (AMNE) at UBC Vancouver is a four-year Bachelor of Arts major on the archaeology, history, languages, literatures and religions of ancient Egypt, the Near East, Greece and Rome, including Judaism and early Christianity. Students can study ancient languages such as Ancient Greek, Latin, Biblical Hebrew and Classical Arabic, and Honours and co-op are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major once they reach second-year standing.",
     officialProgramUrl:
@@ -2797,7 +2797,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Art History at UBC Vancouver is a four-year Bachelor of Arts major from the Department of Art History, Visual Art and Theory, in which students learn to analyze images, objects and visual culture in their historical and cultural contexts. Majors can concentrate on the arts of Europe and the Americas, the Indigenous Americas, or East and South Asia, using resources such as the Belkin Art Gallery and the Museum of Anthropology, and Honours and co-op are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and enter the major in Year 2 after at least 3 credits of 100- or 200-level Art History.",
     officialProgramUrl:
@@ -2858,7 +2858,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "French at UBC Vancouver is a four-year Bachelor of Arts major in French Language, Literatures and Cultures from the Department of French, Hispanic and Italian Studies, designed for students with intermediate or higher French. Students study French grammar and writing, French literature from the Middle Ages to today, and Francophone literatures and cultures from Quebec to Africa and the Caribbean; Honours, co-op and exchanges in France, Belgium, Switzerland and Quebec are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major, starting when their French level allows.",
     officialProgramUrl:
@@ -2887,7 +2887,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "German Studies at UBC Vancouver is a four-year Bachelor of Arts major from the Department of Central, Eastern and Northern European Studies on the culture, film, history, language, literature, media and thought of the German-speaking world. No previous German is needed: students build up through the GERN language sequence to at least B2 level and combine it with courses taught in English and German, and Honours and co-op are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major once they reach second-year standing.",
     officialProgramUrl:
@@ -2932,7 +2932,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Hispanic Studies at UBC Vancouver is offered as the Bachelor of Arts Major in Spanish from the Department of French, Hispanic and Italian Studies, covering Spanish language at all levels and the literature and cultures of Spain and Latin America. Students reach at least B2 Spanish and take courses from translation to the Latin American novel and Spanish film, with co-op and exchanges with universities in Latin America and Spain available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major once they reach second-year standing.",
     officialProgramUrl:
@@ -3009,7 +3009,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Theatre Studies at UBC Vancouver is a four-year Bachelor of Arts major from the Department of Theatre and Film that analyzes theatre and performance through textual, historical, sociological and philosophical approaches. Students start with introductory courses in theatre studies, acting, production and design, then focus on theatre history, dramaturgy and methods, using the Frederic Wood and Dorothy Somerset theatres; Honours and co-op are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major once they reach second-year standing.",
     officialProgramUrl:
@@ -3054,7 +3054,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Modern European Studies at UBC Vancouver is an interdisciplinary Bachelor of Arts major administered by the Department of Central, Eastern and Northern European Studies (CENES), combining European languages, history, art, music, literature, philosophy, politics and economics. Students take approved courses across these fields plus 12 credits of a European language other than English, and can go on exchange to universities across Europe; co-op is available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major once they reach second-year standing.",
     officialProgramUrl:
@@ -3083,7 +3083,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Medieval Studies at UBC Vancouver, listed in the Academic Calendar as the Major in Global Medieval and Early Modern Studies, is an interdisciplinary Bachelor of Arts major on societies from about 500 to 1800 CE across Africa, East Asia, Europe, the Middle East and South and Southeast Asia. Students combine courses from departments such as history, art history, English, Asian studies and music, and co-op is available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major once they reach second-year standing.",
     officialProgramUrl:
@@ -3128,7 +3128,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Music at UBC Vancouver, as listed on UBC's program pages, is the Bachelor of Arts Major in Music from the School of Music, for students who want to study music as one of the liberal arts. Students take core music history, theory and ensemble or world-music courses similar to the Bachelor of Music but without private instrumental or vocal lessons, and Honours and co-op are available. This is not a direct-entry program and needs no audition: students are admitted to the Bachelor of Arts and declare the major after completing 54 credits and the required music courses.",
     officialProgramUrl:
@@ -3157,7 +3157,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 48,779.80 per year for international students (Music rate, CAD 1,434.70 per credit x 34 credits) and CAD 7,027.46 for Canadian students (CAD 206.69 per credit x 34 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 50,730.72 per year for international students (Music rate, CAD 1,492.08 per credit x 34 credits) and CAD 7,167.88 for Canadian students (CAD 210.82 per credit x 34 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Opera at UBC Vancouver is a four-year Bachelor of Music major for singers who want a career in opera performance or production, offered within the School of Music's advanced performance streams. Students build vocal technique, repertoire and operatic acting over four years, take opera workshop, opera history and theatre techniques, and study Italian, French and German (6 credits each), with fully staged productions with orchestra each year. Admission is by audition: students apply to UBC, complete the BMus supplemental application and audition, and need a successful audition and interview with the Director of Opera.",
     officialProgramUrl:
@@ -3186,7 +3186,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Fine Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra. Students also pay their own production costs: at least CAD 2,500 for FIPR 333 and CAD 3,500 for FIPR 433.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Fine Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra. Students also pay their own production costs: at least CAD 2,500 for FIPR 333 and CAD 3,500 for FIPR 433.",
     description:
       "Film Production at UBC Vancouver is a four-year Bachelor of Fine Arts from the Department of Theatre and Film, teaching the techniques, practice and theory of filmmaking in small cohorts of about 20 students. Students make their own films and can go deeper into documentary, alternative cinema, screenwriting and producing, and must cover part of their production costs (at least CAD 2,500 for FIPR 333 and CAD 3,500 for FIPR 433). Admission is competitive: students apply to the BFA through UBC and submit a portfolio to the department, entering directly from high school or transferring into Year 2.",
     officialProgramUrl:
@@ -3263,7 +3263,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Astronomy at UBC Vancouver is a four-year BSc that uses physics and mathematics to study the universe, from stars, black holes and exoplanets to galaxies and cosmology, with courses in computational physics and astronomical measurement. It is offered as a major or as the Combined Honours in Physics and Astronomy, which UBC recommends for graduate study and research careers, and co-op is available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Astronomy specialization at the end of first year.",
     officialProgramUrl:
@@ -3291,7 +3291,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Chemistry at UBC Vancouver is a four-year BSc that studies matter and how it changes, with electives that let students focus on biological, computational, environmental, theoretical or materials chemistry. Undergraduate research is a priority, through upper-level research courses and summer research awards, and the program is offered as a major or honours (with combined options such as Chemical Biology or Biochemistry and Chemistry), with co-op available. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the Chemistry specialization at the end of first year.",
     officialProgramUrl:
@@ -3335,7 +3335,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Combined Honours in Physics and Astronomy at UBC Vancouver is a four-year BSc honours program that pairs an extended physics and mathematics core with astronomy and astrophysics courses and an honours thesis in either subject. It is the route UBC recommends for students aiming at graduate study and research careers in astronomy, and co-op is available through the Department of Physics and Astronomy. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for this honours specialization at the end of first year.",
     officialProgramUrl:
@@ -3396,7 +3396,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Science rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Science rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Combined Major in Computer Science and Physics at UBC Vancouver is a four-year BSc that combines core computer science, such as software construction, algorithms and computer systems, with the core courses of a physics degree. A Combined Honours version is also offered, and co-op is available through Computer Science. This is not a direct-entry program: students are admitted to the Faculty of Science (BSc) and apply for the combined major at the end of first year, through the same competitive process as the Computer Science major.",
     officialProgramUrl:
@@ -3520,7 +3520,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "20 months",
     language: "English",
     tuitionNote:
-      "2026/27 tuition: CAD 206.69 per credit for Canadian students (Nursing rate; CAD 6,200.70 for a 30-credit load). The program is 81 credits over five consecutive terms. Open to domestic applicants only, so no international rate applies. Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 tuition: CAD 210.82 per credit for Canadian students (Nursing rate; CAD 6,324.60 for a 30-credit load). The program is 81 credits over five consecutive terms. Open to domestic applicants only, so no international rate applies. These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Bachelor of Science in Nursing at UBC Vancouver is an intensive, full-time, in-person program from the MacIsaac School of Nursing that prepares students to practise as registered nurses. Students enter at third-year level and complete five consecutive terms (about 20 months) of nursing theory and clinical practice in acute care and community settings, supported by a clinical simulation lab. This is not a direct-entry program: applicants need a completed bachelor's degree or at least 48 non-nursing university credits, and the program is open to Canadian citizens, permanent residents and refugees only.",
     officialProgramUrl:
@@ -3596,7 +3596,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 7,234.15 for Canadian students (Midwifery rate, CAD 206.69 per credit x 35 credits). Open to Canadian citizens and permanent residents only, so no international rate applies. Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 7,378.70 for Canadian students (Midwifery rate, CAD 210.82 per credit x 35 credits). Open to Canadian citizens and permanent residents only, so no international rate applies. These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Bachelor of Midwifery at UBC Vancouver is a four-year program from the Faculty of Medicine that prepares students to become registered midwives, providing primary care through pregnancy, birth and the first months after birth. It combines the humanities and social and biomedical sciences with extensive clinical experience, with cohorts in Vancouver, Fraser Health (Surrey) and Vancouver Island (Victoria) and an option for students outside the Lower Mainland to do most of year one from their home community. Only about 20 students are admitted each year, applicants need post-secondary human biology and first-year English, and the program is open to Canadian citizens and permanent residents only.",
     officialProgramUrl:
@@ -3624,7 +3624,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Asian Language and Culture at UBC Vancouver is a four-year Bachelor of Arts major from the Department of Asian Studies that combines advanced language study with a focus on China, Chinese Literature, Japan, Korea, or South Asia (Hindi-Urdu, Persian, Punjabi or Sanskrit). The 48-credit major mixes upper-level language courses with Asian culture courses and a research-intensive course, and Honours (by department permission) and co-op are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major after completing 27 credits, with no prerequisite courses.",
     officialProgramUrl:
@@ -3653,7 +3653,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "First Nations and Endangered Languages (FNEL) at UBC Vancouver is an interdisciplinary Bachelor of Arts major in the Institute for Critical Indigenous Studies on the documentation, conservation and revitalization of endangered languages and Indigenous knowledge systems. Through a partnership with the Musqueam Indian Band, students can take classes in the Musqueam (Coast Salish) language and cultural heritage, held at the Musqueam Indian Reserve, alongside other First Nations language courses and methods courses on language documentation. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major once they reach second-year standing.",
     officialProgramUrl:
@@ -3682,7 +3682,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Latin American Studies at UBC Vancouver is an interdisciplinary Bachelor of Arts major, administered through the Faculty of Arts' First-Year and Interdisciplinary Programs, on the cultures, languages, societies, geography, politics and history of Latin America. The 42-credit major draws on anthropology, art history, geography, history, political science and Spanish or Portuguese, and UBC has exchange agreements with universities in Brazil, Chile, Costa Rica and Mexico; co-op is available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major once they reach second-year standing.",
     officialProgramUrl:
@@ -3711,7 +3711,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "United States Studies at UBC Vancouver is an interdisciplinary Bachelor of Arts major administered by the Department of Political Science, combining political science, history and economics to build an in-depth understanding of the United States and Canada-US relations. Students take ECON 101 and 102, HIST 237 and POLI 220 in the first two years, then 30 upper-level credits including POLI 320A on US government and a research-intensive senior seminar; co-op is available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major, in consultation with a program advisor, once they reach second-year standing.",
     officialProgramUrl:
@@ -3740,7 +3740,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Romance Studies at UBC Vancouver is a four-year Bachelor of Arts major from the Department of French, Hispanic and Italian Studies on the languages, literatures and cultures of the Romance world, including French, Spanish, Italian, Portuguese and Catalan. Students can study more than one Romance language and take core RMST courses plus elective clusters, with Honours, co-op and exchanges in Europe and Latin America available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and enter the major at second-year standing with program approval.",
     officialProgramUrl:
@@ -3769,7 +3769,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "2 years",
     language: "English",
     tuitionNote:
-      "2026/27 tuition: CAD 51,530.40 per year for international students (Social Work rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 tuition: CAD 53,591.40 per year for international students (Social Work rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Bachelor of Social Work at UBC Vancouver is a CASWE-accredited professional degree from the School of Social Work, completed in two years full-time (or three years part-time). It trains students in generalist social work practice, combining courses in theory, policy, research and practice methods with a supervised practicum in a social agency, and puts social justice and structural analysis at its centre. This is not a direct-entry program: applicants need at least 60 university credits or a bachelor's degree, including SOWK 200 and 201, and about 60 students are admitted each year.",
     officialProgramUrl:
@@ -3813,7 +3813,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Pharmaceutical Sciences rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Pharmaceutical Sciences rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Bachelor of Pharmaceutical Sciences at UBC Vancouver is a four-year degree from the Faculty of Pharmaceutical Sciences that covers the science of drug discovery and development, including pharmacology, medicinal chemistry, formulations, nanomedicine, diagnostics and analytical chemistry. Students choose a course-based option, an experiential option with a one-term research project or industry practicum, or honours with research, and train on lab equipment such as UHPLC mass spectrometry and NMR. It is not a pre-pharmacy or pharmacist-licensing program; students are admitted directly from secondary school into year one (or into year two as transfers) after an interview, with about 80 places.",
     officialProgramUrl:
@@ -3842,7 +3842,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Speech Sciences at UBC Vancouver is a four-year Bachelor of Arts major administered by the Department of Linguistics, with courses from Linguistics, Psychology and the School of Audiology and Speech Sciences, designed to prepare students for graduate work in speech-language pathology or audiology. Students study research methods, language structure, child language acquisition, anatomy and physiology, experimental psychology and instrumental phonetics, and can gain experience in the School of Audiology and Speech Sciences' research labs; co-op is available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and can declare the major after completing 27 credits.",
     officialProgramUrl:
@@ -3871,7 +3871,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Cinema Studies at UBC Vancouver is a four-year Bachelor of Arts major from the Department of Theatre and Film covering world cinema, film history and aesthetics, and how film industries and audiences shape what reaches the screen. Majors take CINE 100, 200-level cinema courses and at least 30 upper-level credits including CINE 331 and 445, and Honours and co-op are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and apply in writing to the major before third year, with admission based on their grades in lower-level cinema courses.",
     officialProgramUrl:
@@ -3900,7 +3900,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 48,779.80 per year for international students (Music rate, CAD 1,434.70 per credit x 34 credits) and CAD 7,027.46 for Canadian students (CAD 206.69 per credit x 34 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 50,730.72 per year for international students (Music rate, CAD 1,492.08 per credit x 34 credits) and CAD 7,167.88 for Canadian students (CAD 210.82 per credit x 34 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Music: Composition at UBC Vancouver is a four-year Bachelor of Music major for students who have already shown ability in composing, with composition study in every year (MUSC 107 to 407) alongside private lessons, ensembles and the BMus core in music history, theory and technology. Students have their works performed by student and faculty ensembles, can use the School's electronic music studio, and must compose and have performed at least 45 minutes of music to graduate; co-op is available. Admission is by application and audition: students apply to UBC and complete the BMus supplemental application, audition and submit a composition portfolio of original scores.",
     officialProgramUrl:
@@ -3929,7 +3929,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 48,779.80 per year for international students (Music rate, CAD 1,434.70 per credit x 34 credits) and CAD 7,027.46 for Canadian students (CAD 206.69 per credit x 34 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 50,730.72 per year for international students (Music rate, CAD 1,492.08 per credit x 34 credits) and CAD 7,167.88 for Canadian students (CAD 210.82 per credit x 34 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Music: Scholarship at UBC Vancouver is a Bachelor of Music major that combines upper-level work in music theory, music history and ethnomusicology with the performance standards of the BMus, as preparation for graduate study in music scholarship. Students keep four years of private lessons and ensembles while adding courses such as MUSC 328, ethnomusicology and music history seminars, with an optional research project. This is not a direct-entry major: students are admitted to the Bachelor of Music by audition, complete two years in another BMus major, and then apply in writing to start Music Scholarship in third year.",
     officialProgramUrl:
@@ -3958,7 +3958,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Fine Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Fine Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Theatre: Acting at UBC Vancouver is a four-year Bachelor of Fine Arts from the Department of Theatre and Film that combines professional actor training with theatre history and theory and a liberal arts education. After a first year of foundation courses, students train in scene study, voice, movement, storytelling and improvisation, then move on to heightened text, devised work and screen acting, and perform in department productions. Admission is by audition: students apply to the BFA through UBC and submit a recorded audition to the department, entering Year 1 from high school or Year 2 as transfers.",
     officialProgramUrl:
@@ -3987,7 +3987,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Fine Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Fine Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Theatre: Design and Production at UBC Vancouver is a four-year Bachelor of Fine Arts from the Department of Theatre and Film that prepares students for work behind the scenes in theatre, film, TV and events. Coursework covers set, costume, lighting and sound design and technology, properties, scenic art, stage management and production design, and all students take on production roles in the department's theatre season. Admission is competitive: students apply to the BFA through UBC and submit a portfolio and letter of intent to the department, entering directly from high school or transferring into Year 2 or 3.",
     officialProgramUrl:
@@ -4017,7 +4017,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 51,530.40 per year for international students (Arts rate, CAD 1,717.68 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 53,591.40 per year for international students (Arts rate, CAD 1,786.38 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Religion at UBC Vancouver is an interdisciplinary Bachelor of Arts major offered by the Program in the Study of Religion, covering religions across regions and historical periods through literary, historical, anthropological, psychological and sociological approaches. Students take core RGST courses on theory and method plus courses from departments such as Ancient Mediterranean and Near Eastern Studies and Asian Studies, finishing with an advanced seminar; Honours (by coordinator permission) and co-op are available. This is not a direct-entry program: students are admitted to the Bachelor of Arts and self-declare the major once they reach second-year standing.",
     officialProgramUrl:
@@ -4129,7 +4129,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "2 years",
     language: "English",
     tuitionNote:
-      "2026/27 tuition: CAD 67,237.20 per year for international students (Medical Laboratory Science rate, CAD 1,769.40 per credit x 38 credits) and CAD 7,854.22 for Canadian students (CAD 206.69 per credit x 38 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 tuition: CAD 69,926.46 per year for international students (Medical Laboratory Science rate, CAD 1,840.17 per credit x 38 credits) and CAD 8,011.16 for Canadian students (CAD 210.82 per credit x 38 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Medical Laboratory Science at UBC Vancouver is a two-year Bachelor of Medical Laboratory Science from the Faculty of Medicine, based in the Department of Pathology and Laboratory Medicine at UBC Hospital, that students enter in third year. It covers the science behind hospital and research laboratory disciplines such as clinical chemistry, haematology, histology, medical microbiology, molecular biology, immunology and cytology, with small classes, extensive hands-on lab work and an optional directed research project. This is not a direct-entry program: students first complete about two years of university prerequisites (or a medical laboratory technologist diploma) and apply during their second year.",
     officialProgramUrl:
@@ -4158,7 +4158,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "5 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 56,620.80 per year for international students (Land and Food Systems rate, CAD 1,769.40 per credit x 32 credits) and CAD 6,614.08 for Canadian students (CAD 206.69 per credit x 32 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 58,885.44 per year for international students (Land and Food Systems rate, CAD 1,840.17 per credit x 32 credits) and CAD 6,746.24 for Canadian students (CAD 210.82 per credit x 32 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "Food and Nutritional Sciences at UBC Vancouver is a competitive double major within the Bachelor of Science in Food, Nutrition, and Health that combines the core requirements of the Food Science and Nutritional Sciences majors in about five years. Students study the chemistry and microbiology of food, its nutritional and sensory properties and the role of nutrients in health and disease, using teaching labs, a sensory space and a pilot plant; the program is approved by the Institute of Food Technologists and co-op is available. This is not a direct-entry program: students are admitted to the BSc in Food, Nutrition, and Health and apply for the double major after first year (or after second year).",
     officialProgramUrl:
@@ -4187,7 +4187,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Kinesiology rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Kinesiology rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Multidisciplinary Science option of the Bachelor of Kinesiology at UBC Vancouver is a four-year program in which students build a cross-disciplinary course plan from the mechanical, physiological, psychological, sociological and pedagogical branches of kinesiology. After the common kinesiology core, students take upper-level courses across at least three of six areas, such as neuromechanics, psychology of movement, sociocultural studies, and systems biology, exercise and health, and can add a minor in Arts, Commerce, Land and Food Systems or Science. Students are admitted directly into the Bachelor of Kinesiology from secondary school and specialize in the option in the upper years.",
     officialProgramUrl:
@@ -4216,7 +4216,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Kinesiology rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Kinesiology rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Neuromechanical and Physiological Sciences option of the Bachelor of Kinesiology at UBC Vancouver is a four-year program that examines the physiological, neural, mechanical and behavioural mechanisms behind human movement, and how they are affected by physical activity, aging and disease. It prepares students for advanced study in human movement science, health and fitness, or certification as a kinesiologist, and the School has 13 research labs, including ones for integrative and cardiovascular physiology and human neurophysiology. Students are admitted directly into the Bachelor of Kinesiology from secondary school and specialize in the option in the upper years.",
     officialProgramUrl:
@@ -4245,7 +4245,7 @@ export const universityOfBritishColumbiaPrograms: Program[] = [
     duration: "4 years",
     language: "English",
     tuitionNote:
-      "2026/27 first-year tuition: CAD 53,082.00 per year for international students (Kinesiology rate, CAD 1,769.40 per credit x 30 credits) and CAD 6,200.70 for Canadian students (CAD 206.69 per credit x 30 credits). Fees for students starting in 2027/28 have not yet been published. Tuition only; student fees, health insurance and housing are extra.",
+      "2027/28 first-year tuition: CAD 55,205.10 per year for international students (Kinesiology rate, CAD 1,840.17 per credit x 30 credits) and CAD 6,324.60 for Canadian students (CAD 210.82 per credit x 30 credits). These 2027/28 fees were approved by the UBC Board of Governors on December 3, 2026, for students starting in 2027 Summer Session or 2027/28 Winter Session. Tuition only; student fees, health insurance and housing are extra.",
     description:
       "The Social and Behavioural Sciences option of the Bachelor of Kinesiology at UBC Vancouver is a four-year program that studies the psychosocial, historical and cultural sides of sport, physical activity and health behaviour, preparing students for leadership and instructional careers in physical activity and sport. Upper-level courses come from areas such as leadership and pedagogy, psychology of movement and sociocultural studies, and the option also meets the UBC Faculty of Education's admission requirements for students who later want to teach physical education. Students are admitted directly into the Bachelor of Kinesiology from secondary school and specialize in the option in the upper years.",
     officialProgramUrl:
